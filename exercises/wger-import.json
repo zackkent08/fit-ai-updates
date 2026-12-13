@@ -1,0 +1,4403 @@
+[
+ {
+  "name": "Axe hold",
+  "category": "strength",
+  "equipment": "Dumbbell",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Hold a dumbbell in each hand and raise your straight arms out to the sides to shoulder height. Hold this position for as long as you can."
+  ],
+  "license": "CC BY-SA 3",
+  "authors": [
+   "GrosseHund"
+  ],
+  "source": "https://wger.de/en/exercise/31/view/",
+  "aliases": []
+ },
+ {
+  "name": "Bear crawls",
+  "category": "cond",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Delts",
+   "Calves",
+   "Chest",
+   "Abs",
+   "Triceps"
+  ],
+  "secondaryMuscles": [
+   "Glutes",
+   "Back",
+   "Quads",
+   "Traps"
+  ],
+  "instructions": [
+   "Rest your weight on your palms and the balls of your feet, not dissimilar to normal pushup position",
+   "Move by stepping with your R palm and L foot, then your L palm and R foot. Basically, walk like a lumbering bear.",
+   "Move as fast as you can. Measure your reps/sets in either distance (i.e. 40 yards) or time (i.e. 45 seconds)",
+   "Works your Pecs, Deltoids, Triceps, Traps, Lats, Abs and Lower Back, Hip Flexors, Quads, Glutes and Calves"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "nate303303"
+  ],
+  "source": "https://wger.de/en/exercise/57/view/",
+  "aliases": []
+ },
+ {
+  "name": "Braced squats",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Glutes"
+  ],
+  "instructions": [
+   "Stand with feet slightly wider than shoulder-width apart, while standing as tall as you can.",
+   "Grab a weight plate and hold it out in front of your body with arms straight out. Keep your core tight and stand with a natural arch in your back.",
+   "Now, push hips back and bend knees down into a squat as far as you can. Hold for a few moments and bring yourself back up to the starting position."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "sevae"
+  ],
+  "source": "https://wger.de/en/exercise/124/view/",
+  "aliases": []
+ },
+ {
+  "name": "Legs-up crunches",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "On your back, legs extended straight up, reach toward your toes with your hands and lift your shoulder blades off the ground and back."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "krisbbb"
+  ],
+  "source": "https://wger.de/en/exercise/174/view/",
+  "aliases": []
+ },
+ {
+  "name": "Dead hang",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Deadhang performed on an edge either with or without added weight (adujst edge or weight to adjust difficulty)"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "2dPREtEZP221u68Akf0JImv5L48"
+  ],
+  "source": "https://wger.de/en/exercise/182/view/",
+  "aliases": []
+ },
+ {
+  "name": "Full sit-outs",
+  "category": "cond",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes",
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "(A) Get in high plank position on your hands and toes.",
+   "(B) Shift your weight to your left hand as you turn your body to the right; bend your right leg behind you and extend your right arm up. Return to the center and repeat on the opposite side. Continue, alternating sides.",
+   "Make it easier: Don’t raise your arm after you bend your leg behind you.",
+   "Make it harder: Balance with your arm and leg extended for two counts."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "http://www.realsimple.com/health/fitness-exercise/"
+  ],
+  "source": "https://wger.de/en/exercise/260/view/",
+  "aliases": []
+ },
+ {
+  "name": "Hercules pillar holds",
+  "category": "strength",
+  "equipment": "Cable",
+  "muscles": [
+   "Biceps",
+   "Triceps"
+  ],
+  "secondaryMuscles": [
+   "Delts"
+  ],
+  "instructions": [
+   "Grab two cables stand in the middle so both have tension and hold"
+  ],
+  "license": "CC BY-SA 3",
+  "authors": [
+   "GrosseHund"
+  ],
+  "source": "https://wger.de/en/exercise/284/view/",
+  "aliases": []
+ },
+ {
+  "name": "Hindu squats",
+  "category": "cond",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Glutes"
+  ],
+  "instructions": [
+   "Start with your feet shoulder width apart and arms slightly behind your back.",
+   "As you descend towards the floor, raise your heels off the ground, while keeping your back as vertical as possible.",
+   "Upon attaining the bottom position, touch the hands to the heels.",
+   "Then stand up ending with the heels on the ground, arms extended in front of the chest then rowing into the start position."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Vilhelmo"
+  ],
+  "source": "https://wger.de/en/exercise/291/view/",
+  "aliases": []
+ },
+ {
+  "name": "Hollow hold",
+  "category": "core",
+  "equipment": "Mat",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Get on a mat and lie on your back. Contract your abs, stretch your arms and legs and raise them (your head and shoulders are also be raised). Make sure your lower back remains in contact with the mat."
+  ],
+  "license": "CC0",
+  "authors": [
+   "Behrooz"
+  ],
+  "source": "https://wger.de/en/exercise/297/view/",
+  "aliases": []
+ },
+ {
+  "name": "Incline plank with floor touch",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Perform the plank with legs elevated, feet on a gymball. Once stabilised, slowly move one foot sideways off the ball, then make it touch the floor, then come back to starting position. Alternate with the other foot.",
+   "This is a core exercise."
+  ],
+  "license": "CC BY-SA 3",
+  "authors": [
+   "Mahoney"
+  ],
+  "source": "https://wger.de/en/exercise/312/view/",
+  "aliases": []
+ },
+ {
+  "name": "Jumping jacks",
+  "category": "cond",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Quads"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "A jumping jack or star jump, also called side-straddle hop in the US military, is a physical jumping exercise performed by jumping to a position with the legs spread wide and the hands going overhead, sometimes in a clap, and then returning to a position with the feet together and the arms at the sides"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "student1234"
+  ],
+  "source": "https://wger.de/en/exercise/320/view/",
+  "aliases": []
+ },
+ {
+  "name": "Wide-stance leg press",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Glutes"
+  ],
+  "instructions": [
+   "Sit on the machine and put your feet on the platform, a bit more than shoulder wide. The feet are turned outwards by a few degrees.",
+   "Lower the weight so much, that the knees form a right angle. Push immediately the platform up again, without any pause. When in the lower position, the knees point a bit outwards and the movement should be always fluid."
+  ],
+  "license": "CC BY-SA 3",
+  "authors": [
+   "wger.de"
+  ],
+  "source": "https://wger.de/en/exercise/374/view/",
+  "aliases": []
+ },
+ {
+  "name": "Pause bench press",
+  "category": "strength",
+  "equipment": "Barbell, Bench",
+  "muscles": [
+   "Chest"
+  ],
+  "secondaryMuscles": [
+   "Triceps"
+  ],
+  "instructions": [
+   "Lower the bar to your chest and pause (but do not rest) there for 2 seconds.",
+   "Press back up.",
+   "use the same weight you would on bench press, but perform only single reps.",
+   "Total the number of reps you did in one set of bench press (if you did 3 sets of 8 do 8 sinlge pause bench reps."
+  ],
+  "license": "CC0",
+  "authors": [
+   "Mens Fitness"
+  ],
+  "source": "https://wger.de/en/exercise/445/view/",
+  "aliases": []
+ },
+ {
+  "name": "Prone scapular retractions",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Traps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Lying on stomach with head on towel.",
+   "Stretch arms straight out to your sides.",
+   "Slowly lift your arms, pulling your shoulderblades together, hold for 3 seconds."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "donaddon"
+  ],
+  "source": "https://wger.de/en/exercise/468/view/",
+  "aliases": []
+ },
+ {
+  "name": "Reverse plank",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Plank with stomach towards ceiling"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "spacetowaste"
+  ],
+  "source": "https://wger.de/en/exercise/500/view/",
+  "aliases": []
+ },
+ {
+  "name": "Roman chair crunches",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Crunches on roman chair. Keep your torso straight, abs tight, and don't come up all the way vertical or lie flat to keep constant tension on your abs."
+  ],
+  "license": "CC BY-SA 3",
+  "authors": [
+   "MaddieBeasley"
+  ],
+  "source": "https://wger.de/en/exercise/505/view/",
+  "aliases": []
+ },
+ {
+  "name": "Smith machine shrugs",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Delts"
+  ],
+  "secondaryMuscles": [
+   "Triceps"
+  ],
+  "instructions": [],
+  "license": "CC BY-SA 3",
+  "authors": [
+   "wger.de"
+  ],
+  "source": "https://wger.de/en/exercise/575/view/",
+  "aliases": []
+ },
+ {
+  "name": "Speed deadlifts",
+  "category": "power",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Hamstrings",
+   "Glutes"
+  ],
+  "secondaryMuscles": [
+   "Quads",
+   "Traps"
+  ],
+  "instructions": [
+   "Deadlift with short (less than one 1min) rest between sets."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "MrSteele"
+  ],
+  "source": "https://wger.de/en/exercise/604/view/",
+  "aliases": []
+ },
+ {
+  "name": "Splinter sit-ups",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Lie on your back with your legs straight and arms at your sides, keeping your elbows bent at 90 degrees.",
+   "As you sit up, twist your upper body to the right and bring your left knee toward your right elbow while you swing your left arm back.",
+   "Lower your body to the starting position, and repeat to your right.",
+   "That's 1 rep."
+  ],
+  "license": "CC BY-SA 3",
+  "authors": [
+   "djblitzd"
+  ],
+  "source": "https://wger.de/en/exercise/607/view/",
+  "aliases": []
+ },
+ {
+  "name": "Squat thrusts",
+  "category": "cond",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes",
+   "Quads",
+   "Abs",
+   "Calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "The burpee, or squat thrust, is a full body exercise used in strength training and as an aerobic exercise.",
+   "The basic movement is performed in four steps and known as a four-count burpee: Begin in a standing position.",
+   "Move into a squat position with your hands on the ground.",
+   "(count 1) Kick your feet back into a plank position, while keeping your arms extended.",
+   "(count 2) Immediately return your feet into squat position.",
+   "(count 3) Stand up from the squat position (count 4)"
+  ],
+  "license": "CC0",
+  "authors": [
+   "BFad07"
+  ],
+  "source": "https://wger.de/en/exercise/616/view/",
+  "aliases": []
+ },
+ {
+  "name": "Sumo squats",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes",
+   "Quads"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Stand with your feet wider than your shoulders, with your toes pointed out at a 45 degree angle and barbell on your shoulder.",
+   "While keeping your back straight, descend slowly by bending at the knees and hips as if you are sitting down (squatting).",
+   "Lower yourself until your quadriceps and hamstrings are parallel to the floor.",
+   "Return to the starting position by pressing upwards and extending your legs while maintaining an equal distribution of weight on your forefoot and heel."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "sophialj"
+  ],
+  "source": "https://wger.de/en/exercise/632/view/",
+  "aliases": []
+ },
+ {
+  "name": "Barbell thrusters",
+  "category": "strength",
+  "equipment": "Barbell",
+  "muscles": [
+   "Delts"
+  ],
+  "secondaryMuscles": [
+   "Traps"
+  ],
+  "instructions": [
+   "Start by doing a front squat",
+   "At the top position, push the bar above your head (similar to a press)",
+   "Lower the bar to the shoulders"
+  ],
+  "license": "CC0",
+  "authors": [
+   "BeLikeWater"
+  ],
+  "source": "https://wger.de/en/exercise/650/view/",
+  "aliases": []
+ },
+ {
+  "name": "Wall handstand",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Handstand against a wall for support (chest facing wall)."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Nash"
+  ],
+  "source": "https://wger.de/en/exercise/711/view/",
+  "aliases": []
+ },
+ {
+  "name": "Wall push-ups",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Delts",
+   "Chest",
+   "Triceps"
+  ],
+  "secondaryMuscles": [
+   "Glutes",
+   "Abs",
+   "Traps"
+  ],
+  "instructions": [
+   "Pushup against a wall"
+  ],
+  "license": "CC BY-SA 3",
+  "authors": [
+   "Dexter"
+  ],
+  "source": "https://wger.de/en/exercise/713/view/",
+  "aliases": []
+ },
+ {
+  "name": "Sloper hang",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Hanging on sloper holds of a fingerboard for a amount of seconds"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "marcelbader"
+  ],
+  "source": "https://wger.de/en/exercise/804/view/",
+  "aliases": []
+ },
+ {
+  "name": "Fingerboard edge hang",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Hang for 10 seconds on a fingerboard with a 20 mm edge"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "marcelbader"
+  ],
+  "source": "https://wger.de/en/exercise/820/view/",
+  "aliases": []
+ },
+ {
+  "name": "Fingerboard pull-ups",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Biceps",
+   "Back"
+  ],
+  "secondaryMuscles": [
+   "Traps"
+  ],
+  "instructions": [
+   "Pullup on a choosen edge of a fingerboard / hangboard"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "marcelbader"
+  ],
+  "source": "https://wger.de/en/exercise/821/view/",
+  "aliases": []
+ },
+ {
+  "name": "TRX biceps curls",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Biceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Grab the handles of the TRX straps, lean your body back, arms and legs extended, with your body positioned in a single straight line. (This is an arm exercise, not an abdominal one.)"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "clafal"
+  ],
+  "source": "https://wger.de/en/exercise/958/view/",
+  "aliases": []
+ },
+ {
+  "name": "Kettlebell curls",
+  "category": "strength",
+  "equipment": "Kettlebell",
+  "muscles": [
+   "Biceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Stand upright and grip the kettlebell with both hands.",
+   "Perform the elbow flexion motion, starting from a fully extended position until your hand reaches shoulder height.",
+   "Spread your legs a little for stability and, to perform the exercise correctly, try not to push with your back or body in general.",
+   "Change the weight of the kettlebell to adjust the difficulty."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [],
+  "source": "https://wger.de/en/exercise/974/view/",
+  "aliases": []
+ },
+ {
+  "name": "Commando pull-ups",
+  "category": "strength",
+  "equipment": "Pull-up bar",
+  "muscles": [
+   "Delts",
+   "Biceps",
+   "Back",
+   "Traps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "variation of the pull-up exercise, it is performed with a grip of one hand supine and one hand prone, do not twist the torso to get back to the front, the head passes once to one side, once to the other."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "clafal"
+  ],
+  "source": "https://wger.de/en/exercise/980/view/",
+  "aliases": []
+ },
+ {
+  "name": "High knees",
+  "category": "cond",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Starting positionStand straight.",
+   "Steps:",
+   "Run in place, putting knees as high up as is comfortable and switching legs at a quick pace."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Miroslav Mazel (imported from Feeel)"
+  ],
+  "source": "https://wger.de/en/exercise/983/view/",
+  "aliases": [
+   "Running in place"
+  ]
+ },
+ {
+  "name": "Floor dips",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Triceps"
+  ],
+  "secondaryMuscles": [
+   "Delts",
+   "Chest"
+  ],
+  "instructions": [
+   "Starting position:",
+   "Sit with your arms behind you, supporting your back.Your fingers should point forward.Your knees should be bent, feet together.",
+   "Steps:",
+   "Raise your hips off the ground, straightening your arms.",
+   "Bend your elbows, bringing your hips down.",
+   "Straighten your arms, returning to the previous position."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Miroslav Mazel (imported from Feeel)"
+  ],
+  "source": "https://wger.de/en/exercise/1000/view/",
+  "aliases": []
+ },
+ {
+  "name": "High plank",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [
+   "Delts",
+   "Triceps"
+  ],
+  "instructions": [
+   "Starting position:",
+   "Get into the high plank position:your hands and toes should be touching the ground, your back, arms and legs should be straight.To get to this position, you can lie down on your stomach, place your hands facing down next to your head, and lifting your arms up until they are straight.",
+   "Steps:",
+   "Maintain the starting position for the entire duration of the exercise."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Miroslav Mazel (imported from Feeel)"
+  ],
+  "source": "https://wger.de/en/exercise/1001/view/",
+  "aliases": []
+ },
+ {
+  "name": "Head turns",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Starting position:",
+   "Sit or stand with your back straight and shoulders down.",
+   "Steps:",
+   "Sit or stand up straight, shoulders dropped.",
+   "Turn your head to the side as far as possible. Stop when you hit a barrier and hold for 5 seconds.",
+   "Return to center position and repeat, changing sides."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Miroslav Mazel (imported from Feeel)"
+  ],
+  "source": "https://wger.de/en/exercise/1007/view/",
+  "aliases": []
+ },
+ {
+  "name": "Levator scapulae stretch",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Starting position:",
+   "Start standing up or sitting down. Turn your head to the left, around 45 degrees or just above your nipple. Place your right hand behind your back or sit on it. Take your left hand and use it to hold the back of your head. Lean your head down slightly.",
+   "Steps:",
+   "After assuming the starting position, press your head against your left hand with slight force. Your hand should press back with equal force, so that your head doesn't move. Hold this position."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Miroslav Mazel (imported from Feeel)"
+  ],
+  "source": "https://wger.de/en/exercise/1013/view/",
+  "aliases": []
+ },
+ {
+  "name": "Neck circles",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Starting position:",
+   "Start sitting or standing. Drop your head down, bringing your chin toward your chest, but not pushing.",
+   "Steps:",
+   "In a slower fluid motion and with your head relaxed and not pushing in any direction:",
+   "lean toward your right shoulder.",
+   "then bring your head back, facing up."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Miroslav Mazel (imported from Feeel)"
+  ],
+  "source": "https://wger.de/en/exercise/1015/view/",
+  "aliases": []
+ },
+ {
+  "name": "Elevated prayer stretch",
+  "category": "mobility",
+  "equipment": "Bench",
+  "muscles": [
+   "Back"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Starting position:",
+   "Kneel in front of a bench, far enough so that your torso can fit between your knees and the bench. With your back straight, place your elbows on the bench, with palms together, hands pointing up.",
+   "Steps:",
+   "On exhale, stretch your chest down toward the floor without moving your lower back. At the same time, bring your hands toward your shoulders, keeping palms together and elbows on the bench.",
+   "Hold for a few seconds.",
+   "On inhale, relax your back to return to the starting position."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "tinman"
+  ],
+  "source": "https://wger.de/en/exercise/1027/view/",
+  "aliases": []
+ },
+ {
+  "name": "Hindu push-ups",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Delts",
+   "Chest"
+  ],
+  "secondaryMuscles": [
+   "Triceps"
+  ],
+  "instructions": [
+   "Exercise to strengthen the shoulders and pectorals.",
+   "Its name is due to the fact that it begins in the Yoga position \"Dog Facing Down\", passing to \"Cobra\" but without resting the legs or torso on the ground to finally end with a normal flexion.",
+   "The exercise can also be performed backwards (back to the starting position).",
+   "As a variation, after doing the push-up, the hip can be raised to return to downward facing dog."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Imobard"
+  ],
+  "source": "https://wger.de/en/exercise/1080/view/",
+  "aliases": []
+ },
+ {
+  "name": "Shoulder dislocates",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Starting position:",
+   "Stand up with your back straight and a resistance band, towel, or broomstick handle in hand. With your hands straight in front of your body and the band between your hands, push your hands apart to both be at around 45 degrees from your body, thumbs facing down. If using a towel or broomstick handle instead, grab it with an overhand grip.",
+   "Steps:",
+   "Keeping your arms outstretched, rotate at the shoulders to bring your arms overhead and then down toward your glutes.",
+   "Rotate at the shoulders in the opposite direction — overhead and then toward your groin.",
+   "Repeat."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "tinman"
+  ],
+  "source": "https://wger.de/en/exercise/1081/view/",
+  "aliases": []
+ },
+ {
+  "name": "Plank shoulder taps",
+  "category": "core",
+  "equipment": "Mat",
+  "muscles": [
+   "Delts",
+   "Glutes",
+   "Abs"
+  ],
+  "secondaryMuscles": [
+   "Back"
+  ],
+  "instructions": [
+   "In the correct plank position, place your feet slightly wider than shoulder-width apart. alternately lift and touch the opposite shoulder with one hand."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "clafal"
+  ],
+  "source": "https://wger.de/en/exercise/1091/view/",
+  "aliases": []
+ },
+ {
+  "name": "Standing hip abductions",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Training a stable stance, predominantly on one leg, is crucial for both sides.",
+   "On the one hand, it prevents discomfort and, on the other, it establishes a stable foundation.",
+   "The practitioner assumes the usual standing position and, with a stable upper body, attempts to repeatedly lift the unloaded leg, bend it at the hip and knee, and then lower it again.",
+   "The movement is also repeated on the other side.",
+   "The exercise trains the stability of the hip-surrounding muscles."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "tregga"
+  ],
+  "source": "https://wger.de/en/exercise/1096/view/",
+  "aliases": []
+ },
+ {
+  "name": "Wall balls",
+  "category": "power",
+  "equipment": "Stability ball",
+  "muscles": [
+   "Delts",
+   "Glutes",
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Biceps",
+   "Chest",
+   "Abs",
+   "Traps"
+  ],
+  "instructions": [
+   "Get a medicine ball, shoulder width stance, squat, thrust the ball as high as possible against the wall and catch"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "philip"
+  ],
+  "source": "https://wger.de/en/exercise/1100/view/",
+  "aliases": []
+ },
+ {
+  "name": "Machine glute kickbacks",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "A GHD hip extension is one of the best exercises for the glutes. While the exercise mainly targets the glutes, it is also excellent for the lower back, the calves and the hamstrings."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Franpol"
+  ],
+  "source": "https://wger.de/en/exercise/1132/view/",
+  "aliases": []
+ },
+ {
+  "name": "Incline bench lat pulldowns",
+  "category": "strength",
+  "equipment": "Cable",
+  "muscles": [
+   "Back"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Lying face down on the incline bench facing the cable machine, perform the pulldown."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Franpol"
+  ],
+  "source": "https://wger.de/en/exercise/1138/view/",
+  "aliases": []
+ },
+ {
+  "name": "Arabesques",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Hamstrings",
+   "Glutes"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Take all your weight onto one leg and you're going to maintain that position, keeping your hips and pelvis level the whole time.",
+   "With your back in a neutral position you want to tilt yourself forward kicking your leg back up and then slowly with your glutes bring yourself back up to neutral."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "cleen"
+  ],
+  "source": "https://wger.de/en/exercise/1141/view/",
+  "aliases": []
+ },
+ {
+  "name": "Dragon squats",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Hamstrings",
+   "Calves",
+   "Glutes"
+  ],
+  "instructions": [
+   "Start standing with your feet hip-width apart.",
+   "Cross your right foot behind you to the left corner and back of the room while bending both knees.",
+   "Return and repeat, alternating sides.",
+   "Keep your hips and shoulders forward as you cross your feet and bend your knees."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "cynomops"
+  ],
+  "source": "https://wger.de/en/exercise/1201/view/",
+  "aliases": []
+ },
+ {
+  "name": "Scorpion kicks",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Get into the push-up position with your shoulders directly above your hands and your feet hip-width apart.",
+   "Make sure that your body forms a straight line from your head to your heels.",
+   "Now pull your right knee towards your chest. While keeping your knee bent, lift your right leg as high as possible with your lower right leg pointing straight up.",
+   "Now rotate your hips so that your right foot swings over your left leg.",
+   "Continue to rotate and move your right foot towards the floor until you are forced to roll onto the outside of your left standing foot. Make sure that you do not rotate your upper body.",
+   "Now return to the starting position and repeat the exercise with your left leg."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lxmx"
+  ],
+  "source": "https://wger.de/en/exercise/1207/view/",
+  "aliases": []
+ },
+ {
+  "name": "Prisoner squats",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes",
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Hamstrings"
+  ],
+  "instructions": [
+   "Stand upright with your chest slightly raised, your feet hip-width apart and your toes pointing straight ahead.",
+   "Bring your hands to the back of your head with your fingers slightly interlaced and your elbows pointing to the side. Push your hips back and bend your knees, keeping your upper body as upright as possible.",
+   "Push your knees outwards, they must never point towards each other. If your upper body moves slightly forward, make sure that it does not bend. Always keep your elbows level with your ears by tensing the muscles between your shoulder blades. If you are flexible enough, you can sink down until your buttocks touch your calves.",
+   "However, make sure that you do not bend your spine.",
+   "Before this happens, reverse the movement and use your heels and glutes to push yourself upwards with so much momentum that your feet lift off briefly and you do a little hop.",
+   "If necessary, correct the position of your feet, arms and upper body before you move on to the next repetition."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lxmx"
+  ],
+  "source": "https://wger.de/en/exercise/1208/view/",
+  "aliases": []
+ },
+ {
+  "name": "Three-point push-ups",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Chest"
+  ],
+  "secondaryMuscles": [
+   "Delts",
+   "Abs",
+   "Triceps"
+  ],
+  "instructions": [
+   "Get into a push-up position with your shoulders directly above your hands and your feet hip-width apart.",
+   "Draw your belly button in towards your spine and tighten your abdominal muscles.",
+   "Lift your left foot about five centimetres off the floor.",
+   "Point your toes straight down.",
+   "Do not move your hips.",
+   "Your body forms a straight line from your head to your heels throughout the exercise."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lxmx"
+  ],
+  "source": "https://wger.de/en/exercise/1209/view/",
+  "aliases": []
+ },
+ {
+  "name": "Tuck front lever",
+  "category": "core",
+  "equipment": "Pull-up bar",
+  "muscles": [
+   "Delts",
+   "Biceps",
+   "Back"
+  ],
+  "secondaryMuscles": [
+   "Triceps"
+  ],
+  "instructions": [
+   "The muscles involved in the Front Lever, most subjected to stress, are mainly the extensors such as: the latissimus dorsi, the teres major, the posterior deltoid and the long head of the biceps."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "clafal"
+  ],
+  "source": "https://wger.de/en/exercise/1214/view/",
+  "aliases": []
+ },
+ {
+  "name": "Reverse snow angels",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Traps"
+  ],
+  "secondaryMuscles": [
+   "Delts",
+   "Hamstrings",
+   "Glutes",
+   "Abs"
+  ],
+  "instructions": [
+   "Lay flat on your stomach with your arms extended in front of you on the ground as your legs are lying flat. Lift both your arms and move them to your side slowly. Then, move them back."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "mike6426"
+  ],
+  "source": "https://wger.de/en/exercise/1215/view/",
+  "aliases": []
+ },
+ {
+  "name": "Fingertip push-ups",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Chest"
+  ],
+  "secondaryMuscles": [
+   "Delts",
+   "Abs",
+   "Triceps"
+  ],
+  "instructions": [
+   "Hand Positioning:",
+   "Start in a plank position with your hands directly beneath your shoulders.",
+   "Spread your fingers wide apart, placing them firmly on the ground.",
+   "Finger Placement:",
+   "Gradually lift your palms off the ground, shifting the weight onto your fingers.",
+   "Focus on distributing the load evenly across your fingertips and thumbs."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [],
+  "source": "https://wger.de/en/exercise/1217/view/",
+  "aliases": [
+   "Flexão de dedo"
+  ]
+ },
+ {
+  "name": "Knee push-ups",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Delts",
+   "Chest"
+  ],
+  "secondaryMuscles": [
+   "Triceps"
+  ],
+  "instructions": [
+   "Start by kneeling on the floor, keeping your knees together. Place your hands on the floor in front of you, slightly wider than shoulder-width apart.",
+   "Make sure your body forms a straight line from head to knees. Hands should be positioned below shoulders.",
+   "Lower your torso towards the ground, bending your elbows while keeping your trunk stable. Keep your knees in contact with the floor.",
+   "Push through your hands to return to the starting position. Be sure to maintain contraction of chest, shoulder and arm muscles at the top of the movement.",
+   "Perform the desired number of repetitions, controlling the movement and maintaining good form."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "PaukOne"
+  ],
+  "source": "https://wger.de/en/exercise/1218/view/",
+  "aliases": []
+ },
+ {
+  "name": "Frog stand",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Delts",
+   "Biceps",
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Starting position:",
+   "Stand with your feet shoulder-width apart and your toes pointing forward, facing a wall or bench for support if needed.",
+   "Bend your knees into a squat position.",
+   "Place your hands on the ground in front of you, shoulder-width apart, with your fingers spread wide.",
+   "Make sure your elbows are under your shoulders and your body forms a straight line from your head to your heels.",
+   "Upward phase:"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "clafal"
+  ],
+  "source": "https://wger.de/en/exercise/1238/view/",
+  "aliases": []
+ },
+ {
+  "name": "Band ankle dorsiflexion",
+  "category": "strength",
+  "equipment": "Band",
+  "muscles": [
+   "Calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "This exercise uses an exercise band. It targets the Soleus and Tibialis anterior."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "erikocobra"
+  ],
+  "source": "https://wger.de/en/exercise/1241/view/",
+  "aliases": []
+ },
+ {
+  "name": "Band ankle plantarflexion",
+  "category": "strength",
+  "equipment": "Band",
+  "muscles": [
+   "Calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Banded plantarflexion is a great way to bridge the gap between plantarflexion range of motion and the more strenuous calf raises in weight bearing.",
+   "This can help strengthen the calf muscles, load the Achilles tendon, and improve plantarflexion range of motion."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "erikocobra"
+  ],
+  "source": "https://wger.de/en/exercise/1242/view/",
+  "aliases": []
+ },
+ {
+  "name": "Front lever",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Back",
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "The front lever is a figure where the body is kept in a horizontal position parallel to the floor."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "clafal"
+  ],
+  "source": "https://wger.de/en/exercise/1245/view/",
+  "aliases": []
+ },
+ {
+  "name": "Ice cream makers",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Back"
+  ],
+  "secondaryMuscles": [
+   "Abs"
+  ],
+  "instructions": [
+   "From the final phase of a pull-up, we push ourselves back with our shoulders until we reach the front lever position. From there, we pull ourselves back up to the starting position."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "clafal"
+  ],
+  "source": "https://wger.de/en/exercise/1248/view/",
+  "aliases": []
+ },
+ {
+  "name": "Front lever pull-ups",
+  "category": "strength",
+  "equipment": "Pull-up bar",
+  "muscles": [
+   "Biceps",
+   "Back",
+   "Abs"
+  ],
+  "secondaryMuscles": [
+   "Delts"
+  ],
+  "instructions": [
+   "in the front lever position, with legs extended or easier if collected, pull by bringing the chest closer to the bar."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "clafal"
+  ],
+  "source": "https://wger.de/en/exercise/1252/view/",
+  "aliases": []
+ },
+ {
+  "name": "Back bridge",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [
+   "Delts",
+   "Hamstrings",
+   "Calves",
+   "Back",
+   "Traps",
+   "Triceps"
+  ],
+  "instructions": [
+   "Lie on the floor with your back resting on the floor and your legs bent, feet flat on the floor, leaving about 20 cm between your feet and your buttocks.",
+   "Your hands remain flat on the floor, pressed against your ears, with your fingers pointing toward your toes.",
+   "Your elbows are bent and pointing toward the ceiling.",
+   "This is the starting position.",
+   "Now push your hips as high as you can, raising your body off the floor, and continue pushing through your hands, extending your elbows and knees, until your back is fully arched (lumbar bridge).",
+   "Your head also comes off the floor and should be level with your elbows, looking back."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "cynomops"
+  ],
+  "source": "https://wger.de/en/exercise/1263/view/",
+  "aliases": []
+ },
+ {
+  "name": "TRX dips",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Triceps"
+  ],
+  "secondaryMuscles": [
+   "Chest"
+  ],
+  "instructions": [
+   "Start with the hands on the suspension trainer and feet on the ground.",
+   "Your hands should be under your shoulders with the feet slightly in front.",
+   "Lower yourself by bringing the hips between the handles and flexing the elbows.",
+   "Extend the elbows to come back to the starting position and repeat."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "cynomops"
+  ],
+  "source": "https://wger.de/en/exercise/1269/view/",
+  "aliases": []
+ },
+ {
+  "name": "Chin-up hold",
+  "category": "strength",
+  "equipment": "Pull-up bar",
+  "muscles": [
+   "Back"
+  ],
+  "secondaryMuscles": [
+   "Biceps",
+   "Traps"
+  ],
+  "instructions": [
+   "Grip the bar with an underhand grip (palms facing you) and pull yourself up until your chin is at or above the bar.",
+   "Hold this top position for the set time, keeping your core tight, your shoulders stable and your body still."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "clafal"
+  ],
+  "source": "https://wger.de/en/exercise/1282/view/",
+  "aliases": []
+ },
+ {
+  "name": "Pseudo planche push-ups",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Delts"
+  ],
+  "secondaryMuscles": [
+   "Chest"
+  ],
+  "instructions": [
+   "You should have the shoulder line in front of your wrists an perform a push-up, maintaining the shoulder in the same position"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "vdrb"
+  ],
+  "source": "https://wger.de/en/exercise/1284/view/",
+  "aliases": []
+ },
+ {
+  "name": "Cable cross triceps extensions",
+  "category": "strength",
+  "equipment": "Cable",
+  "muscles": [
+   "Triceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "The high-cable cross tricep extension is an isolation exercise for targeting the triceps,",
+   "particularly the long head. It utilizes cables and handles grasped with opposite hands, allowing for a unique pressing motion that can be effective for building tricep strength. Unlike exercises that use a straight bar or rope, this variation can be more comfortable on your wrists and elbows"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "JackSparrow"
+  ],
+  "source": "https://wger.de/en/exercise/1298/view/",
+  "aliases": []
+ },
+ {
+  "name": "Helms rows",
+  "category": "strength",
+  "equipment": "Dumbbell",
+  "muscles": [
+   "Back"
+  ],
+  "secondaryMuscles": [
+   "Traps"
+  ],
+  "instructions": [
+   "Setup: Place your chest on the end of a bench, using a towel or anything soft to keep your chest protected. You want your chest to be in contact with the bench around the nipple line. Your back should be almost parallel to the floor",
+   "Execution: When you’re starting the exercise, focus on pulling your elbows back until you feel maximum tightness in the lats.",
+   "If you want to get some trap activation with the exercise, relax your shoulder blades when the weights are hanging down and then retract them as you start the rep."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "carlos3c"
+  ],
+  "source": "https://wger.de/en/exercise/1303/view/",
+  "aliases": []
+ },
+ {
+  "name": "DB hex press",
+  "category": "strength",
+  "equipment": "Dumbbell",
+  "muscles": [
+   "Chest",
+   "Triceps"
+  ],
+  "secondaryMuscles": [
+   "Delts"
+  ],
+  "instructions": [
+   "Engage the muscles",
+   "Position your feet wide",
+   "Controlled movement",
+   "Slow movement",
+   "Bring the weights toward your lower chest/stomach"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Anastasious"
+  ],
+  "source": "https://wger.de/en/exercise/1353/view/",
+  "aliases": []
+ },
+ {
+  "name": "Rotary torso machine",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Slow and Steady",
+   "Not too much weight"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "6LXBO"
+  ],
+  "source": "https://wger.de/en/exercise/1374/view/",
+  "aliases": []
+ },
+ {
+  "name": "Hamstring kicks",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Hamstrings"
+  ],
+  "secondaryMuscles": [
+   "Glutes"
+  ],
+  "instructions": [
+   "Stand with your feet hip-width apart and extend one arm in front of you. Swing that leg up in front of you and back down while keeping your leg as straight as possible and your toes pointed up.Repeat with the other leg."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "captive0592"
+  ],
+  "source": "https://wger.de/en/exercise/1387/view/",
+  "aliases": []
+ },
+ {
+  "name": "Elephant walks",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Hamstrings"
+  ],
+  "secondaryMuscles": [
+   "Calves"
+  ],
+  "instructions": [
+   "Hinge at your hips until you feel a stretch behind your knees. Bend one leg while the other is straight then fluidly bend the other knee while straightening the first knee."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "captive0592"
+  ],
+  "source": "https://wger.de/en/exercise/1391/view/",
+  "aliases": [
+   "Walking Hamstring Stretch"
+  ]
+ },
+ {
+  "name": "Lateral leg swings",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Hamstrings"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Hold onto a wall or something near you for support. Swing one leg across the front of your body, then back and out to the side. Repeat while slowly increasing your range of motion."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "captive0592"
+  ],
+  "source": "https://wger.de/en/exercise/1395/view/",
+  "aliases": [
+   "Lateral Leg Swings"
+  ]
+ },
+ {
+  "name": "Standing pancake stretch",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Hamstrings"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Stand and open your legs as wide as possible into a straddle position. Then bend at the hips, pushing them back while keeping your back straight."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "captive0592"
+  ],
+  "source": "https://wger.de/en/exercise/1396/view/",
+  "aliases": []
+ },
+ {
+  "name": "Hamstring chokes",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Hamstrings"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Sit on the ground and bend one leg, bringing your knee toward you.",
+   "Place your hand behind your hamstring and gently pull your leg toward your chest, feeling a stretch in the back of your thigh.",
+   "Straighten your leg, extending up toward the ceiling."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "captive0592"
+  ],
+  "source": "https://wger.de/en/exercise/1398/view/",
+  "aliases": [
+   "Dynamic Hamstring Stretch"
+  ]
+ },
+ {
+  "name": "Roll-downs",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [
+   "Hamstrings"
+  ],
+  "instructions": [
+   "Stand with your feet hip-width apart and slowly roll your upper body forward, one vertebra at a time, until your hands touch the ground or as far as you can comfortably go.",
+   "Roll back up to the starting position in the same controlled manner."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "captive0592"
+  ],
+  "source": "https://wger.de/en/exercise/1399/view/",
+  "aliases": []
+ },
+ {
+  "name": "Cossack squats",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes",
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Calves",
+   "Abs"
+  ],
+  "instructions": [
+   "The Cossack Squat is a multi-joint exercise that works mainly on the legs and buttocks, but also involves stabilizing muscles.",
+   "It is an excellent exercise for improving strength, mobility and stability in a functional way."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "clafal"
+  ],
+  "source": "https://wger.de/en/exercise/1407/view/",
+  "aliases": []
+ },
+ {
+  "name": "Dragon flags",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [
+   "Delts",
+   "Glutes",
+   "Back",
+   "Triceps"
+  ],
+  "instructions": [
+   "Keep your body completely rigid throughout the movement, avoiding sagging in your lower back.",
+   "Use a firm grip to stabilize your upper body.",
+   "Start with simpler versions (such as with bent knees) to build strength and control."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "clafal"
+  ],
+  "source": "https://wger.de/en/exercise/1409/view/",
+  "aliases": []
+ },
+ {
+  "name": "Bicycle crunches",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Bicycle crunches are a core exercise performed on the floor.",
+   "Lie on your back with your hands behind your head and legs extended.",
+   "Lift your shoulders off the ground, bring one knee toward your chest, and twist your torso so your opposite elbow meets the knee.",
+   "Alternate sides in a pedaling motion, ensuring controlled movements and engaging your core throughout the exercise."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "hpmbala@gmail.com"
+  ],
+  "source": "https://wger.de/en/exercise/1412/view/",
+  "aliases": []
+ },
+ {
+  "name": "Toe taps",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Toe taps are a core-focused exercise performed lying on your back.",
+   "Lie flat with your arms by your sides and your legs raised to a tabletop position (knees bent at 90 degrees).",
+   "Slowly lower one foot to gently tap the floor, keeping your core engaged and your lower back pressed into the ground.",
+   "Return to the starting position and alternate legs.",
+   "This exercise strengthens the core while minimizing strain on the lower back."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "hpmbala@gmail.com"
+  ],
+  "source": "https://wger.de/en/exercise/1425/view/",
+  "aliases": []
+ },
+ {
+  "name": "Standing side crunches",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Standing side crunches are a dynamic exercise that targets the obliques while improving balance and stability.",
+   "Stand upright with your feet shoulder-width apart and hands behind your head or holding a dumbbell in one hand.",
+   "Lean your torso to one side, contracting your obliques, while bringing your elbow toward your hip (or crunching toward the weight if using a dumbbell).",
+   "Return to the starting position and alternate sides or perform all repetitions on one side before switching."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "hpmbala@gmail.com"
+  ],
+  "source": "https://wger.de/en/exercise/1426/view/",
+  "aliases": []
+ },
+ {
+  "name": "Pin squats",
+  "category": "strength",
+  "equipment": "Barbell",
+  "muscles": [
+   "Hamstrings",
+   "Glutes",
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Abs"
+  ],
+  "instructions": [
+   "Set security pins to about the height of your sticking point",
+   "Lower the bar, rest on the pins for 2s keeping tension",
+   "Stand up with maximum force"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "M9"
+  ],
+  "source": "https://wger.de/en/exercise/1437/view/",
+  "aliases": []
+ },
+ {
+  "name": "Seated W curls",
+  "category": "strength",
+  "equipment": "Bench, Dumbbell",
+  "muscles": [
+   "Biceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Sit on bench with 60° incline",
+   "Hold dumbbells beside body near the ground, palms facing outwards, arms fully extended",
+   "Move dumbbells up using only biceps and without momentum"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "M9"
+  ],
+  "source": "https://wger.de/en/exercise/1448/view/",
+  "aliases": []
+ },
+ {
+  "name": "Cobra stretch",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [
+   "Chest"
+  ],
+  "instructions": [
+   "The Cobra Stretch is a back extension exercise that helps improve spinal flexibility and relieve lower back tension.",
+   "To perform, lie face down on the floor with your hands placed under your shoulders.",
+   "Press your palms into the floor and lift your chest while keeping your hips on the ground.",
+   "Keep your elbows slightly bent and your shoulders relaxed.",
+   "Hold the stretch for a few seconds, then slowly lower yourself back down.",
+   "This exercise is beneficial for improving posture and reducing lower back stiffness."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "hpmbala@gmail.com"
+  ],
+  "source": "https://wger.de/en/exercise/1450/view/",
+  "aliases": [
+   "Cobra Pose"
+  ]
+ },
+ {
+  "name": "Cable press-arounds",
+  "category": "strength",
+  "equipment": "Cable",
+  "muscles": [
+   "Delts",
+   "Chest",
+   "Triceps"
+  ],
+  "secondaryMuscles": [
+   "Biceps"
+  ],
+  "instructions": [
+   "Set the cable pulley at chest height and attach a D-handle bar. Grab",
+   "the handle with a neutral grip and hold it next to your chest with your",
+   "elbow fully flexed and tight to your side. Turn away from the pulley so",
+   "your torso is at 45 degrees.",
+   "Hold the other side of the functional trainer with your corresponding hand. Assume a staggered stance for better balance.",
+   "While keeping your chest proud, extend your elbow at 45 degrees"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Expenses7000"
+  ],
+  "source": "https://wger.de/en/exercise/1457/view/",
+  "aliases": []
+ },
+ {
+  "name": "Cable Y-raises",
+  "category": "strength",
+  "equipment": "Cable",
+  "muscles": [
+   "Delts",
+   "Back",
+   "Traps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Attach a D-Bar to the cable machine. Perform a motion akin to drawing a sword from across your body."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Expenses7000"
+  ],
+  "source": "https://wger.de/en/exercise/1458/view/",
+  "aliases": []
+ },
+ {
+  "name": "Underhand DB dead rows",
+  "category": "strength",
+  "equipment": "Dumbbell",
+  "muscles": [
+   "Biceps"
+  ],
+  "secondaryMuscles": [
+   "Back"
+  ],
+  "instructions": [
+   "The Dumbbell Underhand Dead Row will involve the back, which means you can try a bit heavier weight. The catch is that you need to be able to control the weight for all the reps.",
+   "Start by holding a pair of dumbbells with your feet shoulder-wide apart and your knees slightly bent.",
+   "Hinge at your hips to lower your torse forward until it's almost parallel to the floor, keeping your back flat and maintaining a slight bend in your knees.",
+   "Exhale as you row the dumbbells to your sides up to chest height, leading with your elbows until your upper arms are just past parallel to the floor and the dumbbells are at ribcage level.",
+   "Slowly lower to the starting position and repeat. Keep your back flat all the time."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Moffi"
+  ],
+  "source": "https://wger.de/en/exercise/1463/view/",
+  "aliases": []
+ },
+ {
+  "name": "Floor skull crushers",
+  "category": "strength",
+  "equipment": "EZ bar",
+  "muscles": [
+   "Triceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Allowing you to safely load more weight than a regular skull crusher, lie on the floor and rest the weight on the floor in between each repetition."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Expenses7000"
+  ],
+  "source": "https://wger.de/en/exercise/1468/view/",
+  "aliases": []
+ },
+ {
+  "name": "Kroc rows",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Back",
+   "Traps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Dumbbell rows with looser technique but heavier weight."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Expenses7000"
+  ],
+  "source": "https://wger.de/en/exercise/1471/view/",
+  "aliases": []
+ },
+ {
+  "name": "Black widow knee slides",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "this bottom-up rotation exercise movement, you’ll cross your knee over and",
+   "drive it into that opposite elbow. Start in high plank position (or tabletop",
+   "position) with hands directly beneath your shoulders. Lift the left knee toward",
+   "the right arm and slide it up the forearm to get more of that posterior pelvic",
+   "tilt and engagement of the abdominal muscles. Then do the opposite side,",
+   "bringing your right knee toward your left hand."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Moffi"
+  ],
+  "source": "https://wger.de/en/exercise/1475/view/",
+  "aliases": []
+ },
+ {
+  "name": "Butterfly sit-ups",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "this midrange exercise your arm muscles provide you with a little bit of",
+   "momentum to help to get you off the ground. You also open them up in overhead",
+   "position which engages the upper back. Start",
+   "lying with feet flat on the ground, knees at an angle, arms crossed in towards your chest. Using",
+   "your ab muscles, bring your upper body off the ground as you open your arms",
+   "into goal post position, then slowly lower yourself back down to return to"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Moffi"
+  ],
+  "source": "https://wger.de/en/exercise/1476/view/",
+  "aliases": []
+ },
+ {
+  "name": "Seated corkscrews",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "do this abs and obliques exercise, start with your hands back behind your body",
+   "and bring your knees in and across, really trying to contract the obliques.",
+   "Then extend your legs back out to starting position and repeat toward the",
+   "opposite side of the abs.",
+   "Beginners",
+   "might find that they can’t even get through the first 45 seconds of this"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Moffi"
+  ],
+  "source": "https://wger.de/en/exercise/1477/view/",
+  "aliases": []
+ },
+ {
+  "name": "Levitation crunches",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "this top down movement, we’re trying to move the upper torso without moving the",
+   "lower torso. Start lying on the ground with feet flat on the floor and crossed",
+   "arms above your head with hands behind head. Lift upper body up and clear your",
+   "shoulder blades off the ground and then hold and pause at the top for a one or",
+   "two count. Try to make the upper abs work and hold that contraction for 10 good",
+   "quality reps."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Moffi"
+  ],
+  "source": "https://wger.de/en/exercise/1478/view/",
+  "aliases": []
+ },
+ {
+  "name": "Sit-up elbow thrusts",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "This",
+   "is a top down rotation movement, and it’s a bit more",
+   "explosive, too.",
+   "Lying with knees bent and feet on the floor, sit up and then drive your left elbow across your entire body toward the right, then come back",
+   "to center and then finally lower yourself down. Then hit the other side."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Moffi"
+  ],
+  "source": "https://wger.de/en/exercise/1479/view/",
+  "aliases": []
+ },
+ {
+  "name": "Drag pushdowns",
+  "category": "strength",
+  "equipment": "Cable, EZ bar",
+  "muscles": [
+   "Triceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Starting",
+   "position for this rope pushdown is standing facing a cable machine with",
+   "the handles of a rope attachment in both hands and feet shoulder width",
+   "apart.",
+   "Hinge",
+   "forward slightly at the hips maintaining an upright chest and bring the"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Moffi"
+  ],
+  "source": "https://wger.de/en/exercise/1481/view/",
+  "aliases": []
+ },
+ {
+  "name": "DB cheat curls",
+  "category": "strength",
+  "equipment": "Dumbbell",
+  "muscles": [
+   "Biceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Starting position is standing",
+   "with feet shoulder width apart.",
+   "Hands should take an underhand",
+   "or supinated grip on the dumbbells holding them with hands shoulder",
+   "width apart.",
+   "Keeping elbows tucked into your"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Moffi"
+  ],
+  "source": "https://wger.de/en/exercise/1482/view/",
+  "aliases": []
+ },
+ {
+  "name": "Plank jacks",
+  "category": "cond",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes",
+   "Abs"
+  ],
+  "secondaryMuscles": [
+   "Calves",
+   "Quads"
+  ],
+  "instructions": [
+   "Jumping jacks from the plank position."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "jayninja"
+  ],
+  "source": "https://wger.de/en/exercise/1489/view/",
+  "aliases": []
+ },
+ {
+  "name": "Bayesian curls",
+  "category": "strength",
+  "equipment": "Cable",
+  "muscles": [
+   "Biceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Cable curl with the shoulder extended backwards, which puts the biceps in a stretched position at the start of the movement."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "aahuja"
+  ],
+  "source": "https://wger.de/en/exercise/1493/view/",
+  "aliases": []
+ },
+ {
+  "name": "DB gorilla rows",
+  "category": "strength",
+  "equipment": "Dumbbell",
+  "muscles": [
+   "Back"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Slightly bent down and knees to mimic a gorilla position and pull/row up the DBs to the chest. DB stay straight (thumbs pointing up)"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "JohnPreston"
+  ],
+  "source": "https://wger.de/en/exercise/1501/view/",
+  "aliases": []
+ },
+ {
+  "name": "DB frog pumps",
+  "category": "strength",
+  "equipment": "Dumbbell",
+  "muscles": [
+   "Glutes"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Similar to hip thrust, but with feet put up together, lifting the butt off the ground in a frog like position."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "JohnPreston"
+  ],
+  "source": "https://wger.de/en/exercise/1503/view/",
+  "aliases": []
+ },
+ {
+  "name": "Kong curls",
+  "category": "strength",
+  "equipment": "Dumbbell",
+  "muscles": [
+   "Biceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "This exercise is somewhat similar to a cable curl and a cable crossover. But instead of a chest/biceps exercise, this exercise targets the brachialis muscle, responsible for that broad arm when viewed from a front view.",
+   "During the exercise, maintain a pronated forearm position with starting position of approx. 45 degree pronated. Start with slightly bend elbows and alternately curl until your hands (your thumb first) meet your upper middle chest (similar to how Kong hits his chest, thus the name of this exercise)."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Moffi"
+  ],
+  "source": "https://wger.de/en/exercise/1511/view/",
+  "aliases": []
+ },
+ {
+  "name": "Handstand",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Delts"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Handstand free standing by pressing arms into the ground and contracting core and glutes"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Fittness69"
+  ],
+  "source": "https://wger.de/en/exercise/1516/view/",
+  "aliases": []
+ },
+ {
+  "name": "Toes-to-bar",
+  "category": "core",
+  "equipment": "Pull-up bar",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [
+   "Back"
+  ],
+  "instructions": [
+   "The name \"Toes to Bar\" says it all: This exercise, in which you hang from a pull-up bar, involves bringing your toes toward the bar, pointing toward your face.",
+   "This really works your abdominal muscles.",
+   "\"Toes to Bar\" is popular in functional fitness programs like Freeletics and CrossFit, and is an effective exercise for six-pack training."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "florian.bussmann"
+  ],
+  "source": "https://wger.de/en/exercise/1529/view/",
+  "aliases": []
+ },
+ {
+  "name": "Pull-up hold",
+  "category": "strength",
+  "equipment": "Pull-up bar",
+  "muscles": [
+   "Biceps",
+   "Back",
+   "Traps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Hold the pull-up movement in any position"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "DiscoCop"
+  ],
+  "source": "https://wger.de/en/exercise/1537/view/",
+  "aliases": []
+ },
+ {
+  "name": "Archer pull-ups",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Back"
+  ],
+  "secondaryMuscles": [
+   "Biceps",
+   "Traps"
+  ],
+  "instructions": [
+   "An archer pull-up is an advanced bodyweight exercise that strengthens your back and biceps, serving as a progression towards a one-arm pull-up. It gets its name from the \"bow-drawing\" position your body takes at the top.Here's how to do it:",
+   "Grip: Grasp a pull-up bar with a wider-than-shoulder-width overhand grip.",
+   "Starting Position: Hang with arms fully extended, engaging your core and keeping your shoulder blades pulled down.",
+   "The Pull: Pull your body up towards one hand, similar to a regular pull-up. At the same time, extend the other arm out to the side, keeping it as straight as possible. Your chin should come towards the hand that is pulling.",
+   "Hold & Lower: Briefly hold the top position where one arm is bent and pulling, and the other is extended. Slowly lower yourself back to the starting position with control.",
+   "Alternate: Repeat the movement, pulling up towards the opposite hand.The key to this exercise is to keep the assisting arm as straight as possible to maximise the load on the working arm. This makes it a challenging but effective exercise for unilateral pulling strength."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Antsy6277"
+  ],
+  "source": "https://wger.de/en/exercise/1545/view/",
+  "aliases": []
+ },
+ {
+  "name": "Larsen press",
+  "category": "strength",
+  "equipment": "Barbell",
+  "muscles": [
+   "Chest"
+  ],
+  "secondaryMuscles": [
+   "Triceps"
+  ],
+  "instructions": [
+   "Put your legs up on a separate Bench and press with no leg drive"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Expenses7000"
+  ],
+  "source": "https://wger.de/en/exercise/1546/view/",
+  "aliases": []
+ },
+ {
+  "name": "Devil's press",
+  "category": "power",
+  "equipment": "Dumbbell",
+  "muscles": [
+   "Delts",
+   "Glutes",
+   "Chest"
+  ],
+  "secondaryMuscles": [
+   "Hamstrings",
+   "Back",
+   "Abs",
+   "Triceps"
+  ],
+  "instructions": [
+   "The Devil’s Press is a hybrid movement combining a dumbbell burpee and a double dumbbell snatch. It’s a full-body, high-intensity exercise that develops strength, power, and metabolic conditioning.",
+   "Start with a dumbbell in each hand and perform a burpee, letting your chest touch the ground while holding the dumbbells.",
+   "Explosively jump your feet forward and swing the dumbbells between your legs.",
+   "Drive the dumbbells overhead in one continuous motion, locking out your arms.",
+   "Lower the dumbbells with control to return to the starting position and repeat"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Settebello"
+  ],
+  "source": "https://wger.de/en/exercise/1556/view/",
+  "aliases": []
+ },
+ {
+  "name": "Snap downs",
+  "category": "power",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Hamstrings",
+   "Glutes",
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Calves",
+   "Abs"
+  ],
+  "instructions": [
+   "Begin in a standing position with your",
+   "arms up over your head and your toes pushing into the ground raising",
+   "your heels up becoming as tall as you can. From this position, perform a",
+   "small hop with both feet slightly coming off of the ground. As you",
+   "land, bend your knees and begin to hinge forward at your hips absorbing",
+   "the landing. Return to the starting position and repeat."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "mountain.potato"
+  ],
+  "source": "https://wger.de/en/exercise/1576/view/",
+  "aliases": []
+ },
+ {
+  "name": "Bretzel stretch",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes"
+  ],
+  "secondaryMuscles": [
+   "Hamstrings",
+   "Back",
+   "Chest"
+  ],
+  "instructions": [
+   "How to Perform the Bretzel Stretch",
+   "Starting Position: Lie on your back on a flat surface, such as a mat. Bend your knees and place your feet flat on the ground.",
+   "Leg Positioning: Lift your right leg and cross it over your left leg, placing your right foot on the outside of your left knee. Your left leg should remain flat on the ground.",
+   "Arm Positioning: Extend your left arm out to the side at shoulder height, keeping it straight. Use your right hand to gently pull your right knee towards the floor on the left side of your body.",
+   "Stretching: As you pull your knee down, try to keep your left shoulder flat on the ground. You should feel a stretch in your hip, lower back, and possibly your chest.",
+   "Hold the Position: Maintain this position for 20-30 seconds, breathing deeply and relaxing into the stretch. Switch sides and repeat the process."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "mountain.potato"
+  ],
+  "source": "https://wger.de/en/exercise/1577/view/",
+  "aliases": []
+ },
+ {
+  "name": "Bronco",
+  "category": "cond",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Fitness test for rugby.",
+   "5 x shuttle runs of 20m, 40m, and 60m (20yd, 45yd, 65yd/far 45yd mark)",
+   "Complete as fast as possible"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "MU5H"
+  ],
+  "source": "https://wger.de/en/exercise/1579/view/",
+  "aliases": []
+ },
+ {
+  "name": "Side-lying internal rotations",
+  "category": "strength",
+  "equipment": "Barbell, Bench, Dumbbell",
+  "muscles": [
+   "Traps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Laying on your side and using the arm closest to the bench, maintain a 90 degree bend at the elbow and allow the weight to fall towards the ground past the bench as low as comfortable.",
+   "Bring the weight up using only rotation of the shoulder to the opposing shoulder."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "CptnFatbeard"
+  ],
+  "source": "https://wger.de/en/exercise/1582/view/",
+  "aliases": []
+ },
+ {
+  "name": "Slider lateral lunges",
+  "category": "strength",
+  "equipment": "Barbell",
+  "muscles": [
+   "Hamstrings",
+   "Glutes",
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Calves",
+   "Abs"
+  ],
+  "instructions": [
+   "Stand upright with your feet hip-width apart, holding a kettlebell close to your chest in goblet position.",
+   "Place one foot on a slider, gliding disc, or towel.",
+   "Keep your chest tall and core engaged.",
+   "Slowly slide the foot outward to the side while bending the opposite knee, lowering your hips into a lateral lunge.",
+   "Keep the working leg’s knee aligned with the toes and avoid letting it collapse inward.",
+   "The non-working leg remains straight and slides smoothly along the floor."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "RiccaBaro"
+  ],
+  "source": "https://wger.de/en/exercise/1604/view/",
+  "aliases": []
+ },
+ {
+  "name": "Typewriter pull-ups",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Biceps",
+   "Back"
+  ],
+  "secondaryMuscles": [
+   "Traps"
+  ],
+  "instructions": [
+   "Hang from a pull-up bar with an overhand grip, slightly wider than shoulder-width.",
+   "Pull yourself up until your chin is above the bar.",
+   "At the top position, instead of going straight down, shift your body to one side by extending one arm while keeping the other arm bent.",
+   "Move smoothly from one side to the other, like a typewriter motion, before lowering yourself back down.",
+   "This exercise increases time under tension and strengthens the lats, biceps, and shoulders while building unilateral pulling strength."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "tenebrizz"
+  ],
+  "source": "https://wger.de/en/exercise/1607/view/",
+  "aliases": []
+ },
+ {
+  "name": "DB donkey kicks",
+  "category": "strength",
+  "equipment": "Dumbbell",
+  "muscles": [
+   "Hamstrings",
+   "Glutes"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "The dumbbell donkey kick is an effective exercise for working the glute and hamstring muscles. This exercise is usually performed on all fours, using a dumbbell to add resistance. The steps for performing it correctly are described below.",
+   "Starting position: Get on all fours on a mat, with your hands aligned under your shoulders and your knees aligned under your hips.",
+   "Placing the dumbbell: Take a dumbbell and place it behind the knee of the leg you are going to lift. Make sure it is held securely to prevent it from falling during the exercise.",
+   "Exercise:",
+   "Inhale and, as you exhale, lift the leg with the dumbbell upward, keeping the knee bent at a 90-degree angle.",
+   "Raise the leg until it is parallel to the floor, feeling the contraction in the glutes."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Tierrasverdes"
+  ],
+  "source": "https://wger.de/en/exercise/1616/view/",
+  "aliases": []
+ },
+ {
+  "name": "Rope pullover rows",
+  "category": "strength",
+  "equipment": "Cable, Incline bench",
+  "muscles": [
+   "Back"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Set up bench in front of cable row machine. Lean over bench to do a row/pullover with rope that targets lats. See picture."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Rottekongen"
+  ],
+  "source": "https://wger.de/en/exercise/1634/view/",
+  "aliases": []
+ },
+ {
+  "name": "Front-to-back leg swings",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Hamstrings"
+  ],
+  "secondaryMuscles": [
+   "Glutes",
+   "Quads"
+  ],
+  "instructions": [
+   "Stand tall next to a wall or stable support. Swing one leg forward and backward in a controlled motion, keeping the torso upright and the core engaged. Alternate legs after completing the repetitions."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Jhonatan"
+  ],
+  "source": "https://wger.de/en/exercise/1670/view/",
+  "aliases": []
+ },
+ {
+  "name": "Neutral-grip pull-ups",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Back"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Execution",
+   "Pulling phase (concentric):",
+   "Drive your elbows down and back, pulling your chest toward your hands.",
+   "Keep your shoulders depressed and retracted (avoid shrugging).",
+   "Focus on squeezing your lats and upper back at the top.",
+   "Top position:"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "daiben"
+  ],
+  "source": "https://wger.de/en/exercise/1696/view/",
+  "aliases": []
+ },
+ {
+  "name": "Tuck L-sit",
+  "category": "core",
+  "equipment": "Bench",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [
+   "Biceps",
+   "Chest",
+   "Quads",
+   "Traps",
+   "Triceps"
+  ],
+  "instructions": [
+   "The tuck L-sit is a bodyweight hold where you support yourself on parallel bars, parallettes, or the floor with straight arms while pulling your knees toward your chest.",
+   "Your hips stay lifted, your spine stays tall, and your feet hover off the ground.",
+   "The goal is to keep your core tight, shoulders depressed, and arms locked out while maintaining the tucked position.",
+   "It’s a core-intensive, shoulder-stabilizing static hold often used as a progression toward the full L-sit."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "clafal"
+  ],
+  "source": "https://wger.de/en/exercise/1704/view/",
+  "aliases": []
+ },
+ {
+  "name": "Sleeper stretch",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Delts"
+  ],
+  "secondaryMuscles": [
+   "Traps"
+  ],
+  "instructions": [
+   "Lie on your side so that you are resting a little weight on your shoulder blade to keep it still",
+   "Extend your arm to 90 degrees in front of you, resting on the floor/mat",
+   "Lift your hand with your elbow so that your fingers point to the ceiling and your palm points towards your feet",
+   "Keeping your elbow still, gently lower your palm toward the floor"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Croak6728"
+  ],
+  "source": "https://wger.de/en/exercise/1711/view/",
+  "aliases": []
+ },
+ {
+  "name": "Doorway pec stretch",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Chest"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Place the forearm vertically on a door frame or stationary object at head height",
+   "Step forward past the arm, keeping it still against the object to stretch the chest"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Croak6728"
+  ],
+  "source": "https://wger.de/en/exercise/1713/view/",
+  "aliases": []
+ },
+ {
+  "name": "DB shoulder pendulums",
+  "category": "mobility",
+  "equipment": "Dumbbell",
+  "muscles": [
+   "Delts",
+   "Back",
+   "Chest",
+   "Traps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Lean forward to rest your hand on a chair or other object, holding a dumbbell in the other hand",
+   "Gently swing the dumbbell in a circular motion"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Croak6728"
+  ],
+  "source": "https://wger.de/en/exercise/1714/view/",
+  "aliases": []
+ },
+ {
+  "name": "Shrimp squats",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes",
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Hamstrings",
+   "Calves"
+  ],
+  "instructions": [
+   "Single leg squat where one leg is behind you."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Happy"
+  ],
+  "source": "https://wger.de/en/exercise/1739/view/",
+  "aliases": []
+ },
+ {
+  "name": "L-sit pull-ups",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Back"
+  ],
+  "secondaryMuscles": [
+   "Biceps",
+   "Abs"
+  ],
+  "instructions": [
+   "Pull-ups performed with your legs held straight out in front of you, so that your body forms an L. Trains both the upper body and the core."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Happy"
+  ],
+  "source": "https://wger.de/en/exercise/1741/view/",
+  "aliases": []
+ },
+ {
+  "name": "Back lever",
+  "category": "core",
+  "equipment": "Pull-up bar",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Hanging from a pull-up bar facing downwards with your arms extended"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Happy"
+  ],
+  "source": "https://wger.de/en/exercise/1742/view/",
+  "aliases": []
+ },
+ {
+  "name": "Hanging windshield wipers",
+  "category": "core",
+  "equipment": "Pull-up bar",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Hang from a pull-up bar, raise your legs to the ceiling. Move lower body from left to right with straight legs like a windshield wiper"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Happy"
+  ],
+  "source": "https://wger.de/en/exercise/1743/view/",
+  "aliases": []
+ },
+ {
+  "name": "Plank reaches",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [
+   "Delts"
+  ],
+  "instructions": [
+   "Position your body in plank position, keeping your eyes on the ground. Raise one arm in front of you and return it. Repeat with the other arm. Raise and return slowly while keeping your body as still as possible."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [],
+  "source": "https://wger.de/en/exercise/1766/view/",
+  "aliases": []
+ },
+ {
+  "name": "Deficit push-ups",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Chest"
+  ],
+  "secondaryMuscles": [
+   "Triceps"
+  ],
+  "instructions": [
+   "Push-ups with your hands on blocks or push-up handles, so that you can lower your chest below the level of your hands."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Rottekongen"
+  ],
+  "source": "https://wger.de/en/exercise/1777/view/",
+  "aliases": []
+ },
+ {
+  "name": "Single-arm cross-body cable pulldowns",
+  "category": "strength",
+  "equipment": "Cable",
+  "muscles": [
+   "Back"
+  ],
+  "secondaryMuscles": [
+   "Delts"
+  ],
+  "instructions": [
+   "on a cable rack place cable high, and with a straight arm pull that cable across you from high to low. focus on tension in back shoulder."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [],
+  "source": "https://wger.de/en/exercise/1795/view/",
+  "aliases": []
+ },
+ {
+  "name": "Trap bar squats",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Hamstrings"
+  ],
+  "instructions": [
+   "A combination of squat and deadlift principles with the use of a hex/trap bar, easing stress on the lower back by better centering the weight."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "kmcalderwood"
+  ],
+  "source": "https://wger.de/en/exercise/1803/view/",
+  "aliases": []
+ },
+ {
+  "name": "Parallel bar support hold",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Delts",
+   "Chest",
+   "Triceps"
+  ],
+  "secondaryMuscles": [
+   "Back",
+   "Abs"
+  ],
+  "instructions": [
+   "Stand between a set of parallel bars.",
+   "Place your hands, knuckles outwards, on the bars.",
+   "Push down on your hands to lift yourself off the floor.",
+   "Hold yourself in this position with your arms straight for the required time."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Croak6728"
+  ],
+  "source": "https://wger.de/en/exercise/1808/view/",
+  "aliases": []
+ },
+ {
+  "name": "Sphinx pose",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Lie on your stomach flat, legs extended and the backs of your feet on",
+   "the ground. Bring your forearms under your shoulders, elbows directly",
+   "underneath. Then press your hands into the floor to lift your chest.",
+   "Draw your shoulder blades together, open your collarbones, and direct",
+   "your gaze forward, while keeping the lower back relaxed."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Joculari"
+  ],
+  "source": "https://wger.de/en/exercise/1810/view/",
+  "aliases": []
+ },
+ {
+  "name": "Landmine squat to press",
+  "category": "strength",
+  "equipment": "Barbell",
+  "muscles": [
+   "Delts",
+   "Glutes",
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Hamstrings",
+   "Abs"
+  ],
+  "instructions": [
+   "Bar Position: Anchor one end of a barbell in a landmine attachment or a secure corner.",
+   "Stance: Stand facing the barbell with feet slightly wider than shoulder-width. Turn your toes out 10–35 degrees to allow for better pelvic movement and depth.",
+   "Grip: Cup the free end of the barbell with both hands (fingers interlaced or overlapping) and hold it at mid-chest level, just below the collarbone.",
+   "Descent: Brace your core and sit back into a squat, keeping your chest up and weight on your heels.",
+   "Depth: Lower until your thighs are at least parallel to the floor. A good reference is when your elbows touch the tops of your thighs or just inside your knees.",
+   "Posture: Ensure your back remains flat and your spine neutral throughout the movement."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "beagle"
+  ],
+  "source": "https://wger.de/en/exercise/1829/view/",
+  "aliases": []
+ },
+ {
+  "name": "Barbell reverse lunges",
+  "category": "strength",
+  "equipment": "Barbell",
+  "muscles": [
+   "Quads"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Stand with your feet hip-width apart, holding a barbell on your upper back.",
+   "Keep your back straight, chest up, and core engaged.",
+   "Take a step back with one leg and lower your body by bending both knees. Ensure that your back knee nearly touches the ground.",
+   "Push off your back foot to return to the starting position.",
+   "Repeat the movement with the other leg.",
+   "Continue alternating between legs for the desired repetitions."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [],
+  "source": "https://wger.de/en/exercise/1830/view/",
+  "aliases": [
+   "Barbell Reverse Lunge"
+  ]
+ },
+ {
+  "name": "Ring support hold",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Hold yourself in a support position on gymnastic rings with arms straight at sides.",
+   "Focus on keeping rings turned out slightly and maintaining hollow body position.",
+   "This is an isometric hold for chest, shoulders, and triceps."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [],
+  "source": "https://wger.de/en/exercise/1832/view/",
+  "aliases": []
+ },
+ {
+  "name": "Trap-3 raises",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Traps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Hinge forwards and bend your knees slightly. Depress and retract the shoulder you will use. Rest the other hand on your knee.",
+   "Raise your hand about 15 degrees overhead, maintaining the position of your shoulder."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Croak6728"
+  ],
+  "source": "https://wger.de/en/exercise/1834/view/",
+  "aliases": []
+ },
+ {
+  "name": "Butterfly stretch",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Sit in a prayer position with the soles of your feet gently pressed together.",
+   "Use your hands to slowly pull your feet inwards towards your groin. Hold for as long as required."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Croak6728"
+  ],
+  "source": "https://wger.de/en/exercise/1843/view/",
+  "aliases": []
+ },
+ {
+  "name": "Frog stretch",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Get on your hands and knees.",
+   "Widen your knees outwards, and drop to your elbows.",
+   "Without moving your elbows or knees, start to rock forwards and backwards, trying to get your bum closer to your feet."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Croak6728"
+  ],
+  "source": "https://wger.de/en/exercise/1844/view/",
+  "aliases": []
+ },
+ {
+  "name": "Horse stance",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Stand as for a squat, with your feet wide and your toes pointed slightly outwards.",
+   "Gently squat into a deep, wide squat - your hips should be below your knees.",
+   "Hold for 3 to 5 seconds.",
+   "Come up under control, and repeat as needed."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Croak6728"
+  ],
+  "source": "https://wger.de/en/exercise/1846/view/",
+  "aliases": []
+ },
+ {
+  "name": "Straddle L-sit",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [
+   "Back",
+   "Chest",
+   "Quads"
+  ],
+  "instructions": [
+   "With your legs in a sitting saddle position, push your body upwards off the ground. Your legs should be horizontal and point straight outwards. Your arms should be between your legs.",
+   "Hold isometrically as long as required."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Croak6728"
+  ],
+  "source": "https://wger.de/en/exercise/1847/view/",
+  "aliases": []
+ },
+ {
+  "name": "L-sit",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Back",
+   "Chest",
+   "Abs"
+  ],
+  "secondaryMuscles": [
+   "Quads",
+   "Triceps"
+  ],
+  "instructions": [
+   "Sit on the ground with your legs together and your arms by your sides. Push your body off the ground using your hands, maintaining the same sitting position so that your legs are straight and your feet do not touch the floor.",
+   "Hold for as long as required."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Croak6728"
+  ],
+  "source": "https://wger.de/en/exercise/1852/view/",
+  "aliases": []
+ },
+ {
+  "name": "Foot-supported L-sit",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Back",
+   "Chest",
+   "Abs"
+  ],
+  "secondaryMuscles": [
+   "Quads",
+   "Triceps"
+  ],
+  "instructions": [
+   "As with an L-sit, but allow your feet to touch the floor to support the some of the weight of your legs."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Croak6728"
+  ],
+  "source": "https://wger.de/en/exercise/1853/view/",
+  "aliases": []
+ },
+ {
+  "name": "Foam roll glutes",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Sit on the foam roller and slowly roll back and forth over your glutes with moderate pressure."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Davidgj32"
+  ],
+  "source": "https://wger.de/en/exercise/1859/view/",
+  "aliases": []
+ },
+ {
+  "name": "Foam roll adductors",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Lie face down with one leg bent out to the side and the foam roller under the inner thigh. Slowly roll back and forth over your adductors with moderate pressure."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Davidgj32"
+  ],
+  "source": "https://wger.de/en/exercise/1860/view/",
+  "aliases": []
+ },
+ {
+  "name": "Hip crossovers",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Lie on your back with your arms stretched out to the sides and your knees bent, legs together.",
+   "Slowly lower both knees to one side while keeping your shoulders and arms on the floor. You should feel a stretch in your hips, glutes and lower back.",
+   "Hold briefly, bring your knees back to the centre and repeat on the other side."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Davidgj32"
+  ],
+  "source": "https://wger.de/en/exercise/1863/view/",
+  "aliases": []
+ },
+ {
+  "name": "Lunge with twist",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "View the video to undestand the exercise"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Davidgj32"
+  ],
+  "source": "https://wger.de/en/exercise/1868/view/",
+  "aliases": []
+ },
+ {
+  "name": "Band scapular retractions",
+  "category": "mobility",
+  "equipment": "Band",
+  "muscles": [
+   "Delts",
+   "Traps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Attach one end of resistance band to wall/upright/... at shoulder height. Insert arm into the loop, at the tricep. Step back until band is pulled straight. Pull back elbow and shoulder against the resistance of the band."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "hurr99"
+  ],
+  "source": "https://wger.de/en/exercise/1877/view/",
+  "aliases": []
+ },
+ {
+  "name": "Shin box IR stretch",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes",
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Starting Position: Sit on the floor with both hips and knees bent at 90-degree angles.",
+   "Leg Placement:",
+   "Place one leg in front of you (external rotation) and the other leg out",
+   "to the side/behind you (internal rotation). The shins and knees should",
+   "remain flat on the ground.",
+   "The Movement:"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "teus_ergaster"
+  ],
+  "source": "https://wger.de/en/exercise/1884/view/",
+  "aliases": []
+ },
+ {
+  "name": "Decline bench leg raises",
+  "category": "core",
+  "equipment": "Incline bench",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Setup: Lie on a decline bench with your head at the top and grip the handles.",
+   "The Start: Extend legs fully, keeping them slightly elevated to engage your core.",
+   "The Lift: Raise your legs toward the ceiling using your abs, not momentum.",
+   "The Squeeze: Pause and contract your lower abdominals at the top.",
+   "The Return: Lower your legs slowly to the starting position with control."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "nishant0712"
+  ],
+  "source": "https://wger.de/en/exercise/1889/view/",
+  "aliases": []
+ },
+ {
+  "name": "Tuck planche",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Delts",
+   "Abs",
+   "Chest"
+  ],
+  "secondaryMuscles": [
+   "Triceps"
+  ],
+  "instructions": [
+   "Basic calisthenics progression for the full planche"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "ISSACS"
+  ],
+  "source": "https://wger.de/en/exercise/1916/view/",
+  "aliases": []
+ },
+ {
+  "name": "Silverback shrugs",
+  "category": "strength",
+  "equipment": "Barbell",
+  "muscles": [
+   "Traps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Stand with your feet shoulder width apart holding the barbell with both hands in front just past shoulder width.",
+   "Bend forward at the hips with a slight bend in your knees, keeping your back straight.",
+   "Engage your shoulder blades, as if you are trying to touch them together.",
+   "Release the shrug.",
+   "Description taken from MuscleWiki"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [],
+  "source": "https://wger.de/en/exercise/1925/view/",
+  "aliases": []
+ },
+ {
+  "name": "Neck CARs",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Controlled Articular Rotations. Slow full circles 3 each way. Cervical mobility."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [],
+  "source": "https://wger.de/en/exercise/1939/view/",
+  "aliases": []
+ },
+ {
+  "name": "Diaphragmatic breathing",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Belly breathing. Hand on chest stays still, hand on belly rises. 8-10 slow breaths."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [],
+  "source": "https://wger.de/en/exercise/1940/view/",
+  "aliases": []
+ },
+ {
+  "name": "Limber 11",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Limber 11",
+   "Source: Joe DeFranco",
+   "1. Foam Roll IT Band [soft_tissue] - 10-15 passes",
+   "2. Foam Roll Adductors [soft_tissue] - 10-15 passes",
+   "3. SMR Glutes (lax ball) [soft_tissue] - 30 sec-2 min",
+   "4. Bent-knee Iron Cross [dynamic] - 5-10 reps each side"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Pete-E automation probe",
+   "Pete-E automation"
+  ],
+  "source": "https://wger.de/en/exercise/1949/view/",
+  "aliases": []
+ },
+ {
+  "name": "Roll-overs into V-sits",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Roll-overs into V-sits",
+   "Part of: Limber 11",
+   "Source: Joe DeFranco",
+   "Prescription: 10 reps",
+   "Type: dynamic"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Pete-E automation"
+  ],
+  "source": "https://wger.de/en/exercise/1954/view/",
+  "aliases": []
+ },
+ {
+  "name": "Fire hydrant circles",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Fire Hydrant Circles",
+   "Part of: Limber 11",
+   "Source: Joe DeFranco",
+   "Prescription: 10 forward / 10 backward",
+   "Type: dynamic"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Pete-E automation"
+  ],
+  "source": "https://wger.de/en/exercise/1956/view/",
+  "aliases": []
+ },
+ {
+  "name": "Step jacks",
+  "category": "cond",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Delts",
+   "Glutes",
+   "Abs"
+  ],
+  "instructions": [
+   "The Step Jack is a low-impact plyometric-style move that provides cardiovascular benefits without the joint stress of jumping. It works the entire body, specifically targeting the legs, core, and shoulders. This move is ideal for beginners, individuals with joint sensitivities, or as a dynamic warm-up to gradually elevate the heart rate.",
+   "Notes (Instructions):",
+   "​Stand upright with your feet together and arms at your sides.",
+   "​Step your right foot out to the side while simultaneously swinging both arms up above your head.",
+   "Bring your right foot back to the center and lower your arms.",
+   "​Immediately repeat the movement, stepping out with your left foot."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Anon#2"
+  ],
+  "source": "https://wger.de/en/exercise/1962/view/",
+  "aliases": [
+   "Side Step Jack",
+   "Low Impact Jumping Jack"
+  ]
+ },
+ {
+  "name": "Marching high knees",
+  "category": "cond",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Calves",
+   "Glutes",
+   "Abs"
+  ],
+  "instructions": [
+   "A low-impact cardio and mobility exercise that strengthens the hip flexors and improves balance.",
+   "​Movement: Stand tall and lift one knee toward your chest as high as comfortable.",
+   "​Arms: Swing the opposite arm forward as you lift your knee, similar to a walking motion.",
+   "​Core: Keep your abs engaged to maintain an upright posture.",
+   "​Pace: Perform the movement with control, alternating legs rhythmically."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Anon#2"
+  ],
+  "source": "https://wger.de/en/exercise/1965/view/",
+  "aliases": [
+   "High Knee March",
+   "​Standing Knee Drives"
+  ]
+ },
+ {
+  "name": "Half-kneeling thoracic rotations",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Begin in a half kneeling position with the",
+   "leg away from the wall stabilized against the wall",
+   "with a ball.",
+   "With both hands directly in front of",
+   "you, rotate one arm open attempting to reach",
+   "the wall behind you."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "amwang4"
+  ],
+  "source": "https://wger.de/en/exercise/1966/view/",
+  "aliases": [
+   "Gentle Thoracic Rotation"
+  ]
+ },
+ {
+  "name": "Reverse clamshells",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Lie on your side with your hips and knees bent, keeping your knees stacked on top of each other. Keep your feet together at first, then keep your knees touching while lifting your top foot upward. Slowly lower the foot back down with control.",
+   "Move only through the hip and avoid rolling your pelvis backward. The movement should be small, controlled, and focused on hip rotation."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "TobiasFalk"
+  ],
+  "source": "https://wger.de/en/exercise/2448/view/",
+  "aliases": []
+ },
+ {
+  "name": "Kickboard kicks",
+  "category": "cond",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes",
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Hamstrings",
+   "Calves",
+   "Abs"
+  ],
+  "instructions": [
+   "Hold a kickboard with both hands, arms extended in front of you, face in the water (lift head forward to breathe when needed).",
+   "Kick from your hips, not your knees, keeping your legs mostly straight with a slight bend and a steady, compact flutter kick.",
+   "This builds leg endurance and keeps your body horizontal without needing to worry about your arms."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Imported from swim plan"
+  ],
+  "source": "https://wger.de/en/exercise/2481/view/",
+  "aliases": []
+ },
+ {
+  "name": "Long lunge pulses",
+  "category": "mobility",
+  "equipment": "Band",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Hold the resistance band (or any other rope-like object, the elasticity is not necessary) above your head, between your hands, with your arms straight. Pull it taught to engage your lats.",
+   "Step forwards into a lunge, dropping until your knee is almost touching the floor.",
+   "Slowly and controlledly pulse your body up and down by about an inch. Repeat for required reps.",
+   "Repeat for other leg."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Croak6728"
+  ],
+  "source": "https://wger.de/en/exercise/2526/view/",
+  "aliases": []
+ },
+ {
+  "name": "Front split stretch",
+  "category": "mobility",
+  "equipment": "Mat",
+  "muscles": [
+   "Hamstrings",
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Calves"
+  ],
+  "instructions": [
+   "Start kneeling.",
+   "Extend one leg out forwards, fully straightened. Follow with your hips so your back leg begins to unfold.",
+   "Carefully lower yourself into the stretch. Do not go beyond your limit.",
+   "Hold for the required time."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Croak6728"
+  ],
+  "source": "https://wger.de/en/exercise/2527/view/",
+  "aliases": []
+ },
+ {
+  "name": "Squat to sky reach",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Back",
+   "Chest"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Drop into a squat.",
+   "Hold one ankle with the opposite hand.",
+   "Fold your other arm to your chest.",
+   "Staying in the squat and keeping hold of your ankle, twist to turn your chest-hand back/outwards until your elbow is pointing at the sky.",
+   "Return to the neutral squatting position with your hand on your chest. Repeat movement as required.",
+   "Repeat on both sides."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Croak6728"
+  ],
+  "source": "https://wger.de/en/exercise/2528/view/",
+  "aliases": []
+ },
+ {
+  "name": "Russian push-ups",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Chest"
+  ],
+  "secondaryMuscles": [
+   "Delts",
+   "Abs",
+   "Triceps"
+  ],
+  "instructions": [
+   "Russian Push-Ups",
+   "Start in a standard push-up position with your hands slightly wider than shoulder-width apart. Lower your chest toward the floor, then shift your body forward while keeping your chest close to the ground. Extend your arms to return to the starting position, then reverse the movement smoothly. Keep your core tight and maintain controlled movement throughout the exercise."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "ege"
+  ],
+  "source": "https://wger.de/en/exercise/2530/view/",
+  "aliases": []
+ },
+ {
+  "name": "Elbow lever",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [
+   "Delts",
+   "Triceps"
+  ],
+  "instructions": [
+   "​A calisthenics static balance skill where the entire body is held straight and parallel to the ground, supported by tucking the elbows firmly into the abdomen or pelvic bones."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "ege"
+  ],
+  "source": "https://wger.de/en/exercise/2531/view/",
+  "aliases": []
+ },
+ {
+  "name": "Planche lean",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Delts",
+   "Chest"
+  ],
+  "secondaryMuscles": [
+   "Biceps",
+   "Abs"
+  ],
+  "instructions": [
+   "A straight-arm calisthenics static hold where you assume a plank position and lean the shoulders as far forward as possible past the wrists with protracted scapulae and a hollow body."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "ege"
+  ],
+  "source": "https://wger.de/en/exercise/2532/view/",
+  "aliases": []
+ },
+ {
+  "name": "Arch hang",
+  "category": "strength",
+  "equipment": "Pull-up bar",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "https://www.youtube.com/watch?v=C995b3KLXS4&t=7s",
+   "Elbows should stay straight",
+   "Hold it for time/reps",
+   "Start at an active hang: https://www.youtube.com/watch?v=HoE-C85ZlCE",
+   "Progress towards a 90 degree in your shoulder"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "wintercyan"
+  ],
+  "source": "https://wger.de/en/exercise/2533/view/",
+  "aliases": []
+ },
+ {
+  "name": "Heavy bag boxing",
+  "category": "cond",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Delts",
+   "Triceps"
+  ],
+  "secondaryMuscles": [
+   "Biceps",
+   "Back"
+  ],
+  "instructions": [
+   "Bag workout for boxing skill development and cardio improvement"
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "SAH"
+  ],
+  "source": "https://wger.de/en/exercise/2542/view/",
+  "aliases": [
+   "Nah workout"
+  ]
+ },
+ {
+  "name": "90/90 breathing",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Controlled breathing drill performed in a 90/90 position to encourage rib, abdominal, and pelvic coordination."
+  ],
+  "license": "CC BY-SA 3",
+  "authors": [],
+  "source": "https://wger.de/en/exercise/2564/view/",
+  "aliases": []
+ },
+ {
+  "name": "Adductor rock-backs",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [
+   "Hamstrings",
+   "Glutes"
+  ],
+  "instructions": [
+   "Start on all fours with your hands under your shoulders and your knees under your hips. Extend one leg straight out to the side with the foot flat on the floor and the toes pointing forward.",
+   "Keep your back flat and slowly push your hips back towards the heel of the kneeling leg until you feel a stretch along the inside of the extended leg. Pause briefly, then return to the starting position. Complete all repetitions on one side before switching legs.",
+   "Mobility exercise for the adductors and the hips."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [],
+  "source": "https://wger.de/en/exercise/2614/view/",
+  "aliases": [
+   "Adductor Rockbacks"
+  ]
+ },
+ {
+  "name": "Quad sets",
+  "category": "mobility",
+  "equipment": "Mat",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "What Are Quad Sets?",
+   "Quad sets are a fundamental exercise used in knee rehabilitation. They focus on strengthening the quadriceps muscles located at the front of the thigh. This exercise is particularly beneficial for individuals recovering from knee injuries or surgeries.",
+   "How to Perform Quad Sets",
+   "Steps to Execute Quad Sets",
+   "Positioning: Sit or lie down with your legs straight.",
+   "Tightening: Tighten the quadriceps muscles while keeping the leg straight. You should see the kneecap move upward."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "aboksz"
+  ],
+  "source": "https://wger.de/en/exercise/2617/view/",
+  "aliases": []
+ },
+ {
+  "name": "Reverse V-squats",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes",
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Hamstrings"
+  ],
+  "instructions": [
+   "Step into the V-squat machine facing the pad, the opposite way from the regular V-squat, so that your chest rests against the pad and your shoulders sit under the shoulder pads. Place your feet on the platform about shoulder width apart and release the safety.",
+   "Brace your core and lower yourself by bending your knees and pushing the hips back until your thighs are roughly parallel to the platform. Drive back up through the heels without locking out the knees.",
+   "Compared to the regular V-squat, the reversed position shifts the emphasis towards the glutes and hamstrings."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "aboksz"
+  ],
+  "source": "https://wger.de/en/exercise/2620/view/",
+  "aliases": []
+ },
+ {
+  "name": "FlexBar wrist extensions",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [
+   "Biceps"
+  ],
+  "instructions": [
+   "Performed with a flexible resistance bar such as a Theraband FlexBar.",
+   "Rest your forearm on your thigh or a table with the palm facing down and the wrist just past the edge.",
+   "Hold the bar in that hand, let the wrist drop, then extend the wrist to raise the bar, keeping the forearm still.",
+   "Lower slowly, taking about three seconds.",
+   "The resistance comes from twisting or bending the flexible bar, so a thicker or stiffer bar increases the load.",
+   "Commonly used for wrist and forearm strengthening and for elbow tendon rehabilitation."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "trs1800"
+  ],
+  "source": "https://wger.de/en/exercise/2636/view/",
+  "aliases": [
+   "Theraband FlexBar Wrist Extension",
+   "Resistance Bar Wrist Extension"
+  ]
+ },
+ {
+  "name": "FlexBar wrist flexions",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [
+   "Biceps"
+  ],
+  "instructions": [
+   "Performed with a flexible resistance bar such as a Theraband FlexBar.",
+   "Rest your forearm on your thigh or a table with the palm facing up and the wrist just past the edge.",
+   "Hold the bar in that hand, let the wrist extend back, then curl the wrist up to raise the bar while the forearm stays still.",
+   "Lower slowly, taking about three seconds.",
+   "Works the wrist flexors, and is the companion movement to FlexBar wrist extension for balanced forearm strengthening."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "trs1800"
+  ],
+  "source": "https://wger.de/en/exercise/2637/view/",
+  "aliases": [
+   "Theraband FlexBar Wrist Flexion",
+   "Resistance Bar Wrist Flexion"
+  ]
+ },
+ {
+  "name": "FlexBar Tyler twists",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [
+   "Biceps"
+  ],
+  "instructions": [
+   "An eccentric exercise for the wrist extensors, done with a flexible resistance bar such as a Theraband FlexBar, and widely used in rehabilitation for lateral epicondylitis (tennis elbow).",
+   "Hold the bar vertically in the affected hand with the wrist extended.",
+   "Grasp the top of the bar with the other hand, palm facing away, and twist the top hand to wind up the bar.",
+   "Bring both arms out in front of you with the bar horizontal, then slowly let the affected wrist untwist the bar over about four seconds while the other hand holds steady.",
+   "Reset and repeat.",
+   "The reverse version, twisting in the opposite direction for the wrist flexors, is used for medial epicondylitis (golfer's elbow)."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "trs1800"
+  ],
+  "source": "https://wger.de/en/exercise/2638/view/",
+  "aliases": [
+   "Tyler Twist",
+   "Theraband FlexBar Tyler Twist"
+  ]
+ },
+ {
+  "name": "Happy baby",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes"
+  ],
+  "secondaryMuscles": [
+   "Hamstrings"
+  ],
+  "instructions": [
+   "Lie on your back and pull your knees towards your armpits. Hold the outside of your feet, your ankles or your shins, with the soles of your feet facing the ceiling and your shins roughly vertical.",
+   "Gently pull your feet down to open the hips while keeping your lower back and head on the floor. Hold the position and breathe calmly, you can also rock gently from side to side."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [],
+  "source": "https://wger.de/en/exercise/2656/view/",
+  "aliases": []
+ },
+ {
+  "name": "Pause squats",
+  "category": "strength",
+  "equipment": "Barbell",
+  "muscles": [
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Hamstrings",
+   "Glutes"
+  ],
+  "instructions": [
+   "Use the same technic as your normal squat. Except that you make a pause at the bottom of the squat for about 1-2 seconds, in other words a bit longer than your normal squat."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "bbk"
+  ],
+  "source": "https://wger.de/en/exercise/2662/view/",
+  "aliases": []
+ },
+ {
+  "name": "Seated knee extension with overpressure",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Hamstrings"
+  ],
+  "secondaryMuscles": [
+   "Quads"
+  ],
+  "instructions": [
+   "A gentle stretch to restore full knee extension.",
+   "Sit with one leg stretched out in front of you and the heel propped on the floor or a low surface, so the knee is unsupported.",
+   "Place both hands on the thigh just above the kneecap.",
+   "Keeping the leg relaxed, gently press down through the hands toward the floor until you feel a stretch behind the knee, and hold for about three seconds before releasing.",
+   "The pressure should produce a stretch, never sharp pain.",
+   "Repeat for the prescribed number of repetitions, then switch legs."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "trs1800"
+  ],
+  "source": "https://wger.de/en/exercise/2664/view/",
+  "aliases": [
+   "Seated Knee Extension Stretch",
+   "Heel Prop Knee Extension"
+  ]
+ },
+ {
+  "name": "Kelso shrugs",
+  "category": "strength",
+  "equipment": "Barbell, Bench",
+  "muscles": [
+   "Traps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Kelso shrugs are a variation of scapular shrugs designed primarily to train scapular retraction, with particular emphasis on the middle trapezius, rhomboids, and, secondarily, the lower trapezius. Unlike conventional shrugs, the goal is not to elevate the shoulders toward the ears, but rather to pull the shoulder blades backward.",
+   "They are typically performed with the chest supported on an incline bench, using either dumbbells or a barbell:",
+   "Lie face down on an incline bench, with your arms extended toward the floor.",
+   "Keep your elbows almost completely locked throughout the movement.",
+   "Starting with the shoulder blades slightly protracted, retract them, trying to bring them closer together.",
+   "Keep your chest firmly supported on the bench; avoid turning the movement into a row by extending your torso."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Friend7857"
+  ],
+  "source": "https://wger.de/en/exercise/2672/view/",
+  "aliases": []
+ },
+ {
+  "name": "Captain's chair oblique knee raises",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [
+   "Chest"
+  ],
+  "instructions": [
+   "Starting position",
+   "Step into the captain's chair (dip station). Rest your forearms on the pads and grip the handles firmly. Keep your back upright and close to the pad and look straight ahead. Bend your legs so that your thighs and shins form roughly a right angle.",
+   "Movement",
+   "Raise your knees while turning your legs slightly to one side, about 30-45 degrees, keeping your thighs parallel to the floor. Then do the same to the other side. You can pause briefly in the middle or go straight to the other side."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "fen"
+  ],
+  "source": "https://wger.de/en/exercise/2675/view/",
+  "aliases": []
+ },
+ {
+  "name": "Single-leg leg press",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Hamstrings",
+   "Calves",
+   "Glutes",
+   "Quads"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Strength training exercise where you push a weight away from your body using one leg at a time on a leg press machine.",
+   "It helps to improve leg strength, balance, and muscular symmetry by isolating each leg individually.",
+   "This exercise is particularly useful for identifying and correcting muscle imbalances between your legs."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "qoxivi"
+  ],
+  "source": "https://wger.de/en/exercise/2677/view/",
+  "aliases": []
+ },
+ {
+  "name": "Tyson push-ups",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Chest",
+   "Triceps"
+  ],
+  "secondaryMuscles": [
+   "Delts",
+   "Abs"
+  ],
+  "instructions": [
+   "Starting Position",
+   "Feet: Place the soles of your feet flat against a vertical wall, with your toes or balls of your feet on the floor.",
+   "Hands: Position your hands on the floor shoulder-width apart, directly under your lower chest or solar plexus.",
+   "Body: Keep your core tight, glutes squeezed, and head in a neutral position. Your knees should hover a few inches above the floor without touching it.",
+   "Movement Pattern",
+   "Lower Down: Flex your elbows (tucked around 45 degrees) to lower your chest toward the floor, stopping just a few centimeters short of touching the ground."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "yahoo.ivory"
+  ],
+  "source": "https://wger.de/en/exercise/2679/view/",
+  "aliases": []
+ },
+ {
+  "name": "Wrist rocks",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Start on all fours with your palms flat on the floor. Slowly rock forward and backward, keeping your hands planted. Move only within a comfortable, pain-free wrist range to gently improve mobility and flexibility."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "nalhilal"
+  ],
+  "source": "https://wger.de/en/exercise/2680/view/",
+  "aliases": []
+ },
+ {
+  "name": "DB cyclist squats",
+  "category": "strength",
+  "equipment": "Dumbbell",
+  "muscles": [
+   "Hamstrings",
+   "Calves",
+   "Quads"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Dumbbell squats with elevated heel position. Stand on either squat wedges or weight plates to raise heels higher than toes, while holding the dumbbells on your sides."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "JuustoKakku"
+  ],
+  "source": "https://wger.de/en/exercise/2682/view/",
+  "aliases": []
+ },
+ {
+  "name": "Active hang",
+  "category": "strength",
+  "equipment": "Pull-up bar",
+  "muscles": [
+   "Back",
+   "Traps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "A static hold from a pull-up bar with straight elbows and actively depressed, stabilized shoulders.",
+   "Grip a secure bar and let your body hang under control.",
+   "Keep your elbows straight and gently draw your shoulders down, away from your ears.",
+   "Maintain this active shoulder position without pulling up, swinging, or repeatedly moving the shoulder blades.",
+   "Hold for up to 30 seconds.",
+   "Stop earlier if your grip opens, shoulder control deteriorates, or pain occurs."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "nalhilal"
+  ],
+  "source": "https://wger.de/en/exercise/2690/view/",
+  "aliases": [
+   "Active Bar Hang",
+   "Active Shoulder Hang"
+  ]
+ },
+ {
+  "name": "Pike hold",
+  "category": "core",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Delts",
+   "Chest"
+  ],
+  "secondaryMuscles": [
+   "Abs",
+   "Triceps"
+  ],
+  "instructions": [
+   "A static bodyweight support with both hands and feet on the floor and hips raised in a pike position.",
+   "Place your hands and feet securely on the floor, then raise your hips.",
+   "Keep your elbows straight and actively push the floor away through your shoulders.",
+   "Maintain a controlled, stationary position without bending your elbows, lowering your head for push-up repetitions, or raising your feet onto a surface.",
+   "Hold for up to 30 seconds.",
+   "Stop earlier for loss of alignment, loss of active shoulder support, or pain."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "nalhilal"
+  ],
+  "source": "https://wger.de/en/exercise/2691/view/",
+  "aliases": [
+   "Floor Pike Hold",
+   "Pike Hold"
+  ]
+ },
+ {
+  "name": "DB radial deviations",
+  "category": "strength",
+  "equipment": "Dumbbell",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Stand tall with your arm hanging straight down by your side.",
+   "Hold a dumbbell by one end of the handle so the weighted end points forward and your thumb is on top.",
+   "Keep the arm completely still and tip the weighted end up toward the ceiling using only the wrist, then lower it slowly.",
+   "This trains radial deviation, the riser used in arm wrestling.",
+   "Slide your hand further from the weight to make it harder."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2725/view/",
+  "aliases": []
+ },
+ {
+  "name": "KB wrist turnovers",
+  "category": "strength",
+  "equipment": "Bench, Kettlebell",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Rest your forearm on a bench or your knee and hold a light kettlebell by the handle with the bell hanging down.",
+   "Keeping the elbow and forearm still, slowly rotate your wrist so the palm turns down, then rotate back so the palm turns up.",
+   "Do the set number of turns in each direction.",
+   "This trains pronation and supination for grip and arm wrestling."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2727/view/",
+  "aliases": []
+ },
+ {
+  "name": "Pull-up negatives",
+  "category": "strength",
+  "equipment": "Pull-up bar",
+  "muscles": [
+   "Back"
+  ],
+  "secondaryMuscles": [
+   "Biceps"
+  ],
+  "instructions": [
+   "Stand on a box or bench under a pull-up bar and step up so your chin is above the bar with your elbows fully bent.",
+   "Take your feet off the box and lower yourself as slowly as you can, aiming for five seconds, until your arms are straight.",
+   "Step back onto the box and repeat.",
+   "This builds the strength needed for full pull-ups."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2730/view/",
+  "aliases": []
+ },
+ {
+  "name": "Towel dead hang",
+  "category": "strength",
+  "equipment": "Pull-up bar",
+  "muscles": [],
+  "secondaryMuscles": [
+   "Back"
+  ],
+  "instructions": [
+   "Hang two towels over a pull-up bar, one for each hand.",
+   "Grip a towel tightly in each hand and hang with your arms straight and your shoulders active for as long as you can.",
+   "The thick, unstable towels make your grip work much harder than a normal bar.",
+   "This builds crushing grip strength for arm wrestling."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2732/view/",
+  "aliases": []
+ },
+ {
+  "name": "Cable cupping",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Attach a single handle to a low cable.",
+   "Rest your forearm on a bench or your thigh with the palm facing up and the cable pulling your hand away from you.",
+   "Curl your fingers and wrist toward you as if cupping a ball, squeeze for a second, then lower slowly.",
+   "This builds the wrist flexion used to control an opponent's hand in arm wrestling."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2733/view/",
+  "aliases": []
+ },
+ {
+  "name": "Cable back pressure",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Biceps"
+  ],
+  "secondaryMuscles": [
+   "Back"
+  ],
+  "instructions": [
+   "Set a cable at chest height and stand side on, holding the handle with your elbow bent about ninety degrees in front of you, like an arm wrestling setup.",
+   "Pull the handle toward your body using your biceps and back, keeping the wrist cupped, then return slowly.",
+   "This trains the hook or back pressure used in arm wrestling."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2734/view/",
+  "aliases": []
+ },
+ {
+  "name": "Cable side pressure",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Chest"
+  ],
+  "secondaryMuscles": [
+   "Delts"
+  ],
+  "instructions": [
+   "Set a cable at chest height and stand side on with the cable on your working side.",
+   "Hold the handle with your elbow bent about ninety degrees and close to your body.",
+   "Press the handle across your body toward your opposite side using your chest and shoulder, then return slowly.",
+   "This trains the side pressure used to pin an opponent in arm wrestling."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2735/view/",
+  "aliases": []
+ },
+ {
+  "name": "Cable wrist pronation",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Attach a strap or handle to a cable at hand height so the cable pulls your palm toward facing up.",
+   "Keep your elbow bent at your side and still.",
+   "Rotate your forearm so the palm turns down against the cable, then let it rotate back slowly.",
+   "This builds pronation strength for rolling an opponent's hand in arm wrestling."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2736/view/",
+  "aliases": []
+ },
+ {
+  "name": "Cable wrist supination",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Biceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Attach a strap or handle to a cable at hand height so the cable pulls your palm toward facing down.",
+   "Keep your elbow bent at your side and still.",
+   "Rotate your forearm so the palm turns up against the cable, then let it rotate back slowly.",
+   "This balances pronation work and protects the elbow."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2737/view/",
+  "aliases": []
+ },
+ {
+  "name": "Hammer levering",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Hold a sledgehammer or an empty dumbbell handle with a plate on one end near the bottom of the handle, arm by your side.",
+   "Using only the wrist, lift the head up in front of you, then lower it slowly.",
+   "Turn around so the head is behind you to train the opposite direction.",
+   "Move your hand further from the weight to make it harder."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2738/view/",
+  "aliases": []
+ },
+ {
+  "name": "DB ulnar deviations",
+  "category": "strength",
+  "equipment": "Dumbbell",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Stand with your arm straight down by your side.",
+   "Hold a dumbbell by one end of the handle with the weighted end pointing behind you.",
+   "Keeping the arm still, lift the weighted end up behind you using only the wrist, then lower it slowly.",
+   "This is the opposite of wrist rising and keeps the wrist balanced."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2739/view/",
+  "aliases": []
+ },
+ {
+  "name": "Gripper squeezes",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Hold a spring hand gripper deep in your palm.",
+   "Squeeze until the handles touch, hold for a second, then open slowly.",
+   "Use a gripper strength you can close for the target reps.",
+   "This builds crushing grip strength for holding on in arm wrestling and in pulling exercises."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2741/view/",
+  "aliases": []
+ },
+ {
+  "name": "Band finger extensions",
+  "category": "strength",
+  "equipment": "Band",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Put a small rubber band around all five fingertips.",
+   "Spread your fingers and thumb open as wide as possible against the band, hold for a second, then close slowly.",
+   "This trains the extensor muscles that open the hand and balances heavy gripping, which helps keep the elbows and wrists healthy."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2742/view/",
+  "aliases": []
+ },
+ {
+  "name": "Hub lifts",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Place a weight plate on the floor with the hub facing up, or use a loading pin with a plate attached.",
+   "Pinch the hub with your fingertips on one side and your thumb on the other, then stand up and hold it for the set time.",
+   "This builds thumb and pinch strength, which helps grip control in arm wrestling."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2743/view/",
+  "aliases": []
+ },
+ {
+  "name": "Fat grip DB holds",
+  "category": "strength",
+  "equipment": "Dumbbell",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Fit thick grip sleeves over two dumbbell handles, or wrap the handles in a towel to make them thicker.",
+   "Stand tall holding one in each hand at your sides and hold for the set time without letting the handles roll in your hands.",
+   "The thicker handle makes your fingers and thumb work much harder than a normal grip."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2744/view/",
+  "aliases": []
+ },
+ {
+  "name": "Rice bucket training",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Fill a deep bucket with dry rice.",
+   "Push your hand into the rice and repeatedly open and close your fist, twist your wrist both ways, and spread your fingers against the rice for the set time.",
+   "This is a low impact way to train every muscle of the hand and forearm and is good for warming up or recovery."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2745/view/",
+  "aliases": []
+ },
+ {
+  "name": "Jumping pull-ups",
+  "category": "strength",
+  "equipment": "Pull-up bar",
+  "muscles": [
+   "Back"
+  ],
+  "secondaryMuscles": [
+   "Biceps"
+  ],
+  "instructions": [
+   "Stand under a pull-up bar on the floor or a low box so you can reach the bar with bent arms.",
+   "Jump and pull at the same time until your chin passes the bar, then lower yourself as slowly as you can.",
+   "This is a beginner step toward full pull-ups."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "lightking"
+  ],
+  "source": "https://wger.de/en/exercise/2748/view/",
+  "aliases": []
+ },
+ {
+  "name": "Quadratus lumborum stretch",
+  "category": "mobility",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Stand and side-bend slowly to one side, feel a gentle stretch along the waist, hold for thirty seconds, switch sides, move gently and stop if you feel sharp pain."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "ruochenma"
+  ],
+  "source": "https://wger.de/en/exercise/2757/view/",
+  "aliases": []
+ },
+ {
+  "name": "Countermovement jumps",
+  "category": "power",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes",
+   "Quads"
+  ],
+  "secondaryMuscles": [
+   "Hamstrings",
+   "Calves"
+  ],
+  "instructions": [
+   "Stand with your feet shoulder-width apart.",
+   "Quickly bend your knees and hips into a shallow squat, then immediately extend your hips, knees and ankles to jump as high as possible.",
+   "Use a natural arm swing to assist the jump.",
+   "Land softly with both feet, absorb the impact and reset before the next repetition."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "AlejandroOS"
+  ],
+  "source": "https://wger.de/en/exercise/2769/view/",
+  "aliases": []
+ },
+ {
+  "name": "German hang",
+  "category": "mobility",
+  "equipment": "Pull-up bar",
+  "muscles": [
+   "Delts"
+  ],
+  "secondaryMuscles": [
+   "Chest"
+  ],
+  "instructions": [
+   "A shoulder extension flexibility exercise that targets the shoulders & chest."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Jack H Woods"
+  ],
+  "source": "https://wger.de/en/exercise/2775/view/",
+  "aliases": []
+ },
+ {
+  "name": "Thread the needle stretch",
+  "category": "mobility",
+  "equipment": "Mat",
+  "muscles": [
+   "Delts",
+   "Back"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Stand on your hands and knees.",
+   "Lift one arm off the floor and reach it across your chest and under your other arm, twisting your head and chest to \"follow\" it. Go as far as is comfortable, and hold the stretch.",
+   "Slowly return to the starting position.",
+   "Repeat on the other side."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "Croak6728"
+  ],
+  "source": "https://wger.de/en/exercise/2776/view/",
+  "aliases": []
+ },
+ {
+  "name": "Garhammer raises",
+  "category": "core",
+  "equipment": "Bench",
+  "muscles": [
+   "Abs"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "An abdominal exersise that combines ab flexion to raise the lower body that is hanging off of the bench and ab extension to return to the starting position."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "John Garhammer"
+  ],
+  "source": "https://wger.de/en/exercise/2777/view/",
+  "aliases": []
+ },
+ {
+  "name": "Frog pumps",
+  "category": "strength",
+  "equipment": "Bodyweight",
+  "muscles": [
+   "Glutes"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+   "Lie on your back with knees bent, soles of the feet together and knees comfortably apart. Brace your trunk and raise your hips by contracting your glutes without arching the lower back. Lower under control and repeat."
+  ],
+  "license": "CC BY-SA 4",
+  "authors": [
+   "chuls"
+  ],
+  "source": "https://wger.de/en/exercise/2779/view/",
+  "aliases": []
+ }
+]
